@@ -1,0 +1,18 @@
+{
+  "summary": "Azure Cobalt 200ベースの仮想マシン（VM）が、Microsoft Ignite 2026で一般提供開始となりました。Cobalt 100比で最大50%の性能向上をうたい、現在14リージョンで利用でき、2026年末までに23リージョンへ拡大する予定です。クラウドネイティブ、データ集約型、エージェント型AIのワークロードを想定し、新たな高メモリー・ストレージ最適化VMシリーズも加わります。",
+  "keyPoints": [
+    "一般提供は14リージョンで開始し、2026年末までに23リージョンへ拡大予定です。提供地域はオーストラリア東部、カナダ中部、米国中部、米国東部、米国東部2、インドネシア中部、イタリア北部、韓国中部、米国南中部、スペイン中部、スウェーデン中部、英国南部、米国西部2、米国西部3です。",
+    "MicrosoftのベンチマークではCobalt 100比で、ウェブ配信は最大1.5倍、Java系は最大1.6倍、AIエージェントのツール実行は最大1.5倍、データベースは1.9倍の性能向上が報告されています。",
+    "VMは5シリーズで提供され、新しい高メモリー最適化Mpsv4はvCPU当たり16 GiB、ストレージ最適化Lpsv5は最大23 TBのローカルNVMeストレージを備えます。",
+    "プロセッサーモードは、全コアを一貫して3.2 GHzで動かすDeterministic Modeと、条件が許せば最大3.6 GHzまで上げ、周波数の変動と引き換えに最大12%の性能向上を得るOpportunistic Modeから選択できます。作成時または作成後にProcessorMode設定で指定できます。"
+  ],
+  "significance": "低遅延や高い処理性能を必要とするデータベース、エージェント型AI、ウェブサービスなどの利用者にとって、ワークロードに合わせたVMシリーズや実行モードを選べる点が重要です。記事中のOpenAIの証言では、同じコア数でより多くの利用者に対応し、ChatGPTの応答開始までの待ち時間を短縮できたとされています。",
+  "summaryEn": "Azure Cobalt 200-based virtual machines (VMs) became generally available at Microsoft Ignite 2026. They claim up to 50% better performance than Cobalt 100, are available in 14 regions, and are planned to expand to 23 regions by the end of 2026. Designed for cloud-native, data-intensive, and agentic AI workloads, they also add new high-memory and storage-optimized VM series.",
+  "keyPointsEn": [
+    "General availability begins in 14 regions, with expansion to 23 regions planned by the end of 2026. The regions are Australia East, Canada Central, Central US, East US, East US 2, Indonesia Central, Italy North, Korea Central, South Central US, Spain Central, Sweden Central, UK South, West US 2, and West US 3.",
+    "Microsoft benchmarks report performance gains over Cobalt 100 of up to 1.5x for web serving, up to 1.6x for Java-based workloads, up to 1.5x for AI agent tool execution, and 1.9x for database workloads.",
+    "The VMs are offered in five series, including the new high-memory-optimized Mpsv4, with 16 GiB per vCPU, and storage-optimized Lpsv5, with up to 23 TB of local NVMe storage.",
+    "Users can choose Deterministic Mode, which runs all cores consistently at 3.2 GHz, or Opportunistic Mode, which can boost to 3.6 GHz when conditions allow and deliver up to 12% more performance at the cost of frequency variability. ProcessorMode can be set at VM creation or later."
+  ],
+  "significanceEn": "For users who need low latency or high performance in databases, agentic AI, web services, and similar workloads, the ability to choose VM series and operating modes for their needs is important. In a testimonial in the article, OpenAI says it could serve more users with the same number of cores and reduce the time people wait for ChatGPT to begin responding."
+}

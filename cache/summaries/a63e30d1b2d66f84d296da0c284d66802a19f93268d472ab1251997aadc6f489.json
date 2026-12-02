@@ -1,0 +1,18 @@
+{
+  "summary": "Microsoft Foundryに、エージェントの利用記録や専門家のフィードバックを改善に生かす継続的改善の仕組みが導入されます。評価基準の設定、問題の特定、最適化、検証を繰り返し、チームが変更を承認してから本番に適用する構成です。関連機能には一般提供中のものとプレビュー中のものがあり、記事では両者が区別されています。",
+  "keyPoints": [
+    "改善基準はチームが選ぶ評価基準で定義します。評価ルーブリックの安全性対応、トレースへの注釈、注釈から作る評価データセット、ゴールデンデータセットはいずれもプレビューです。一方、繰り返し発生する問題を分類して原因候補を示すInsightsと、LangGraph・LangChain・CrewAI製エージェントの可視化は一般提供中です。",
+    "Agent optimizerは評価に照らして変更候補をテストし、最終的な適用はチームが決めます。Insightsからの修正連携、経験に基づくスキル最適化、品質を保ちながら費用を抑えるコスト最適化はプレビューです。スキルはバージョン管理され、再利用やロールバックができます。",
+    "Managed Trainingは従来のmanaged fine-tuningの名称変更で、Programmed TrainingはPythonで学習レシピを記述してFoundryのサーバーレスGPUで実行するプレビュー機能です。記事中の顧客事例では、Alaska Airlinesの評価スコアが調整前81.2%から調整後91.1%に上がったとされています。",
+    "新バージョンは現行版との統計的な比較で改善を検証でき、GitHub ActionsまたはAzure DevOpsのリリース工程に品質基準の確認を組み込めます。継続的評価は既に利用可能で、本番トラフィックの採点、ゴールデンデータセットの定期評価、レッドチームスキャン、品質・安全性・遅延・トークン使用量の監視に対応します。"
+  ],
+  "significance": "Foundryでエージェントを運用するチームは、実際の利用状況や専門家の判断を次の評価・改善に反映し、変更を本番に出す前に自社基準で確かめられます。自動提案だけで本番の挙動が変わるのではなく、適用判断はチームに残るため、品質や費用を管理しながら改善を積み重ねる仕組みとして位置付けられています。",
+  "summaryEn": "Microsoft Foundry is introducing continuous improvement for agents, using run traces and expert feedback to inform future changes. Teams can set evaluation criteria, identify issues, optimize agents, and validate changes before approving them for production. The article distinguishes features that are generally available from those in preview.",
+  "keyPointsEn": [
+    "Teams define improvement criteria through evaluations. Safety support in rubric evaluators, trace annotations, evaluation datasets built from annotations, and golden datasets are in preview. Insights, which groups recurring issues and suggests likely causes, and visibility for agents built with LangGraph, LangChain, and CrewAI are generally available.",
+    "Agent optimizer tests candidate changes against evaluations, while teams decide what to apply. Sending Insights findings to the optimizer, experience-based skill optimization, and cost optimization are in preview. Skills are versioned and can be reused or rolled back.",
+    "Managed Training is the renamed managed fine-tuning capability. Programmed Training is in preview and lets engineers define training recipes in Python for execution on Foundry serverless GPUs. In the article's customer example, Alaska Airlines reports an evaluation score increase from 81.2% before tuning to 91.1% after tuning.",
+    "Teams can use statistical comparisons to validate a new version against the current one and include quality checks in GitHub Actions or Azure DevOps release pipelines. Continuous evaluation is already available for scoring live traffic, regularly evaluating golden datasets, running red-team scans, and monitoring quality, safety, latency, and token usage."
+  ],
+  "significanceEn": "Teams operating agents in Foundry can feed real usage and expert judgment into subsequent evaluations and improvements, then check changes against their own standards before releasing them to production. Since the team retains the decision to apply a proposed change, Foundry presents this as a way to improve agents over time while managing quality and cost."
+}

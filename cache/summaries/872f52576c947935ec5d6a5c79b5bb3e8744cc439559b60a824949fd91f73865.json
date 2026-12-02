@@ -1,0 +1,20 @@
+{
+  "summary": "Microsoft IQは、Work IQ、Fabric IQ、Foundry IQ、Web IQと350超のサードパーティーコネクターを束ね、組織固有の業務知識やデータをエージェントに活用させる企業向けコンテキスト管理基盤として発表された。新しいビジネスプラグインでは、統制されたコンテキストやスキル、信頼できる情報源をまとめ、複数のエージェントやプラットフォームで再利用できる。機能ごとに提供状況は異なり、Foundry IQ Serverlessは2026年12月に一般提供予定、Web IQは全Azure顧客向けに利用可能で、料金は1,000回あたり1ドルからとしている。",
+  "keyPoints": [
+    "Microsoft IQは4つのIQと350超のコネクターを統合する。ビジネスプラグインに業務コンテキストやスキル、信頼できる情報源をまとめ、Microsoft Copilot、GitHub Copilot、Foundry、ChatGPT、Claudeなどでエージェント間・チーム間に再利用できる。",
+    "Work IQでは、Business Applications、Retrieve、会議中のリアルタイムコンテキスト、複数段階のタスク処理、細粒度MCPポリシー、OpenAI・Anthropicプラグインが一般提供。Memory、Office文書の作成・編集、Listenイベント購読、人による承認付きのエージェントポリシー管理はパブリックプレビュー。",
+    "Fabric IQでは、Power BIセマンティックモデルのMicrosoft Copilot利用とFabric appsが一般提供。ExcelでのFabric接続やChatGPT・Claude向けコネクター、GitHub Copilotでのオントロジー利用、IQ sharingによるオントロジー共有はプレビューで、Fabric data agentsのMicrosoft Copilot対応は一般提供が近日予定。",
+    "Foundry IQのナレッジグラフとMicrosoft Retriever 1はプレビュー、SharePoint（indexed）ナレッジソースは権限サポート付きで一般提供。Foundry IQ Serverlessは2026年12月に一般提供予定で、容量を事前確保せず利用量に応じて課金される。",
+    "Web IQは待機リストなしで全Azure顧客が利用でき、料金は1,000回あたり1ドルから。Auto／Auto AdvancedモードでWeb、画像、動画、ニュース、新設のPlaces・Weatherを統合し、サイトやドメインの対象制御もできる。Commerceはプライベートプレビュー。"
+  ],
+  "significance": "組織の業務知識や統制ルールをプラグインとして複数のエージェントで共有できるため、企業チームはエージェントごとに業務の前提を作り直さずに済み、権限や承認を保ちながら活用できる。記事では、Microsoftと共同開発したAEMOの電力系統運用向け機能が12週間未満で構築され、人間の管理下で運用者の判断を支援すると紹介している。",
+  "summaryEn": "Microsoft announced Microsoft IQ, an enterprise context management platform that combines Work IQ, Fabric IQ, Foundry IQ, Web IQ, and more than 350 third-party connectors to bring organizations’ own knowledge and data to agents. New business plugins package governed context, skills, and authoritative sources for reuse across agents and platforms. Availability varies by feature: Foundry IQ Serverless is planned for general availability in December 2026, while Web IQ is available to all Azure customers, with pricing starting at $1 per 1,000 calls.",
+  "keyPointsEn": [
+    "Microsoft IQ combines four IQs and more than 350 connectors. Business plugins package business context, skills, and authoritative sources for reuse across agents and teams in Microsoft Copilot, GitHub Copilot, Foundry, ChatGPT, Claude, and other environments.",
+    "Work IQ features generally available include Business Applications, Retrieve, real-time meeting context, multi-step task support, granular MCP policies, and OpenAI and Anthropic plugins. Memory, Office document creation and editing, Listen event subscriptions, and agent policy governance with human approval are in public preview.",
+    "In Fabric IQ, Power BI semantic models in Microsoft Copilot and Fabric apps are generally available. Fabric-connected Excel features, connectors for ChatGPT and Claude, ontology access in GitHub Copilot, and ontology sharing through IQ sharing are in preview; Fabric data agents in Microsoft Copilot are expected to reach general availability soon.",
+    "Foundry IQ knowledge graphs and Microsoft Retriever 1 are in preview, while the SharePoint (indexed) knowledge source is generally available with permissions support. Foundry IQ Serverless is planned for general availability in December 2026 and uses usage-based pricing without reserved capacity.",
+    "Web IQ is available to all Azure customers without a waitlist, starting at $1 per 1,000 calls. Auto and Auto Advanced unify Web, Images, Videos, News, and the new Places and Weather sources; site and domain controls are available. Commerce is in private preview."
+  ],
+  "significanceEn": "Because organizations can share business knowledge and governance rules across agents through plugins, enterprise teams can avoid rebuilding business context for each agent while retaining controls such as permissions and approval. The article cites AEMO’s power-grid operations capability, co-developed with Microsoft in less than 12 weeks, as supporting operators’ decisions while humans remain in control."
+}

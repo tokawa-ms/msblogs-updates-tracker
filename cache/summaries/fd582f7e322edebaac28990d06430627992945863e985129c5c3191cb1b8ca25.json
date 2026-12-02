@@ -1,0 +1,16 @@
+{
+  "summary": "GitHub Copilot code reviewは、複数の独立したAIレビュアーと集約方式を組み合わせ、既存のLiteとBalancedを再構成するとともに、新しいMax tierを投入した。Maxは重要なプルリクエスト向けで、より多くの問題を見つける一方、レビュー時間と読む指摘も増える。記事では、各tierの構成、品質・コスト・時間のトレードオフ、今後の動的レビュー構想を説明している。",
+  "keyPoints": [
+    "各tierの構成は、LiteがGPT-5.6 Lunaの4レビュアーと投票方式、BalancedがGPT-6.1 Solの3レビュアーとGPT-6 Astraによるエージェント集約、MaxがGPT-6.1 Solを4体、Claude Opus 5.5を2体、GPT-6 Astraを2体使い、GPT-6.1 Solで集約する方式。",
+    "ReviewBenchでは、GPT-6.1 SolとClaude Opus 5.5を組み合わせると、1プルリクエスト当たり3ドルの価格点で、重大バグの検出率が単一モデルの61.3%から66.2%へ4.9ポイント上がった。tier設計では、9月16日〜10月7日に外部分を含む140万件のプルリクエストを用いたオンライン実験も行われた。",
+    "LiteとBalancedは通常約4分で完了し、Maxは中央値で約12分、90パーセンタイルで最大20分かかる。Maxは1レビュー当たり約2件の指摘を残す一方、LiteとBalancedは約1.1〜1.2件で、tier間の目標コストはおおむね約6倍ずつ上昇する。"
+  ],
+  "significance": "開発者は、反復中の頻繁な確認には短時間のLite、最終確認にはより徹底的だが時間と指摘数が増えるMaxなど、プルリクエストの段階に応じてレビューの深さを選べる。Balancedはその中間として位置づけられており、複数モデルの補完性と集約方式を使って、見逃しを抑えつつ重複や誤検知によるノイズを減らすことが狙いだ。",
+  "summaryEn": "GitHub Copilot code review has rebuilt its existing Lite and Balanced tiers using multiple independent AI reviewers and aggregation, and introduced a new Max tier. Intended for high-stakes pull requests, Max aims for broader coverage but takes longer and leaves more findings to read. The article explains the tiers’ configurations, quality, cost and time trade-offs, and a future plan for dynamic reviews.",
+  "keyPointsEn": [
+    "Lite uses four GPT-5.6 Luna reviewers with voting; Balanced uses three GPT-6.1 Sol reviewers with agentic aggregation by GPT-6 Astra; Max uses four GPT-6.1 Sol, two Claude Opus 5.5, and two GPT-6 Astra reviewers, aggregated by GPT-6.1 Sol.",
+    "On ReviewBench, combining GPT-6.1 Sol and Claude Opus 5.5 raised the share of critical bugs found from 61.3% to 66.2%, a 4.9-point gain at $3 per pull request. Tier design also included online experiments involving 1.4 million pull requests, including external ones, from September 16 to October 7.",
+    "Lite and Balanced typically finish in about four minutes; Max takes about 12 minutes at the median and up to 20 minutes at the 90th percentile. Max leaves about two findings per review, compared with about 1.1–1.2 for Lite and Balanced, and target costs rise roughly sixfold from one tier to the next."
+  ],
+  "significanceEn": "Developers can choose review depth according to the stage of a pull request: faster Lite reviews for frequent iteration, or the more thorough but slower and more finding-heavy Max for final review. Balanced is positioned between them. The approach aims to use complementary models and aggregation to reduce missed issues while limiting noise from duplicates and false positives."
+}

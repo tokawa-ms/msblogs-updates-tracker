@@ -1,0 +1,18 @@
+{
+  "summary": "Oracle AI Database@Azureを基盤に、MicrosoftとOracleは業務データとWork IQの情報を組み合わせるAIエージェント連携を発表し、Excel、Teams、Microsoft Copilotから利用できるようにします。Azure Workload Center for Oracleは限定プレビューとして発表され、Oracle AI Databaseプラグイン for Excelは本日から利用可能です。開発者はMicrosoft FoundryからMCPサーバーなどを通じてOracleデータを使うエージェントを構築できます。",
+  "keyPoints": [
+    "Azure Workload Center for Oracleは限定プレビューで、Workload Virtual Instance（WVI）にワークロードの構成、リソース、依存関係を集約します。Azure Monitor Health ModelsやMicrosoft Azure Copilot Run Oracleエージェントとの連携で、アプリ、データベース、インフラの監視情報をつなぎます。",
+    "エージェントのデータベースアクセスではMicrosoft Entra認証とOracle Deep Data Securityを利用でき、既存のユーザー権限の範囲にアクセスを制限します。データベース呼び出しは管理対象MCPサーバーを通り、操作は監査可能です。",
+    "Oracle AI Databaseプラグイン for Excelは本日利用可能で、ExcelからOracle Databaseに直接接続してデータを取り込み、表計算ソフトを離れずにCopilotで分析できます。",
+    "Microsoft Foundryで構築するエージェントは、OCI上またはOracle AI Database@Azure上のデータベースに、管理対象MCPサーバー経由で承認済みのSQL・PL/SQL操作、ツール、事前定義レポートを使ってアクセスできます。利用可能なツールはアプリケーションロールで制御されます。"
+  ],
+  "significance": "Oracleデータを扱う分析担当者や業務ユーザーは、ExcelやCopilotなど普段の作業環境でデータを分析し、業務上の説明や対応案を作れるようになります。IT運用担当者には複数レイヤーを横断する監視と監査の手段が、開発者には権限を管理しながらOracleデータにつながるエージェントを構築する方法が示されています。",
+  "summaryEn": "Built on Oracle AI Database@Azure, Microsoft and Oracle announced AI-agent integrations that combine business data with Work IQ context and are accessible through Excel, Teams, and Microsoft Copilot. Azure Workload Center for Oracle was announced in limited preview, while the Oracle AI Database plug-in for Excel is available today. Developers can build agents using Oracle data through Microsoft Foundry and MCP servers.",
+  "keyPointsEn": [
+    "Azure Workload Center for Oracle is in limited preview and brings workload architecture, resources, and dependencies together in a Workload Virtual Instance (WVI). Integrations with Azure Monitor Health Models and the Microsoft Azure Copilot Run Oracle agent connect monitoring signals across application, database, and infrastructure layers.",
+    "Database access for agents can use Microsoft Entra authentication and Oracle Deep Data Security to stay within users’ existing permissions. Database calls go through a managed MCP server, and activity is auditable.",
+    "The Oracle AI Database plug-in for Excel is available today. It connects Excel directly to Oracle Database so users can bring data into a worksheet and analyze it with Copilot without leaving Excel.",
+    "Agents built with Microsoft Foundry can access Oracle databases running on OCI or Oracle AI Database@Azure through managed MCP servers, using approved SQL and PL/SQL operations, tools, and predefined reports. Application roles control which tools are available."
+  ],
+  "significanceEn": "Business users and analysts working with Oracle data can analyze it and prepare explanations or action plans in familiar tools such as Excel and Copilot. IT operators get monitoring across multiple workload layers and audit capabilities, while developers have a way to build agents connected to Oracle data with access governed by permissions."
+}

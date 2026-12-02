@@ -1,0 +1,18 @@
+{
+  "summary": "Microsoft Foundryでは、falとの提携を通じ、Kling、LTX、MiniMaxの動画生成モデルをパブリックプレビューとして順次展開する。初期ラインアップはKling v3 Pro、LTX-2.5 Fast／Pro、MiniMax H3 Max／H3 Max Turboで、テキストまたは画像から動画を生成する選択肢を提供する。モデルごとに速度や品質、音声機能が異なり、開発者は用途や要件に応じて使い分けられる。",
+  "keyPoints": [
+    "初期モデルはKling v3 Pro、LTX-2.5 Fast／Pro、MiniMax H3 Max／H3 Max Turboの5種類。テキストからの動画生成に加え、画像を動かす用途にも対応する。",
+    "Kling v3 Proはネイティブ音声生成とカスタム要素に対応。LTX-2.5 Fastは速度重視、LTX-2.5 Proは高忠実度重視で、両モデルともテキスト／画像からの動画生成と同期音声に対応する。MiniMax H3 Max系はプロンプトへの追従、美観、推論性能に焦点を当てた後学習版。",
+    "初期ポートフォリオは米国でホストされ、Microsoft Foundryは米国ホストのKling 3エンドポイントを提供する最初のプロバイダーとされる。データ所在地の要件がある組織には、各モデルのデータ処理・保存条件の確認が求められる。",
+    "価格は生成動画1秒あたりの米ドル表示で、モデルと解像度により異なる。例としてMiniMax H3 Max Turboは480pで0.025ドル、1080pで0.08ドル。Kling v3 Proは音声なしで0.1232ドル、音声ありで0.1848ドル、音声と音声制御ありで0.2156ドル。"
+  ],
+  "significance": "開発者は、動画生成の各工程で速度、出力品質、コストなどの要件に合うモデルを選び、アプリケーションの中で組み合わせられる。企業チームにとっては、モデルの品質・性能・コストを評価できる一方、データ所在地の要件がある場合はモデルごとの処理・保存条件も確認する必要がある。",
+  "summaryEn": "Microsoft Foundry is rolling out Kling, LTX, and MiniMax video-generation models in public preview through its partnership with fal. The initial lineup includes Kling v3 Pro, LTX-2.5 Fast and Pro, and MiniMax H3 Max and H3 Max Turbo, offering video generation from text or images. The models differ in speed, quality, and audio features, letting developers choose according to their requirements.",
+  "keyPointsEn": [
+    "The initial lineup has five models: Kling v3 Pro, LTX-2.5 Fast and Pro, and MiniMax H3 Max and H3 Max Turbo. They support video generation from text and use cases that animate images.",
+    "Kling v3 Pro supports native audio generation and custom elements. LTX-2.5 Fast prioritizes speed, while LTX-2.5 Pro prioritizes high fidelity; both support text- and image-to-video generation with synchronized audio. The MiniMax H3 Max variants are post-trained versions focused on prompt adherence, aesthetics, and inference performance.",
+    "The initial portfolio is hosted in the US, and Microsoft Foundry is described as the first provider to offer a US-hosted Kling 3 endpoint. Organizations with data residency requirements should review each model's data processing and storage terms.",
+    "Prices are listed in US dollars per generated video second and vary by model and resolution. For example, MiniMax H3 Max Turbo costs $0.025 at 480p and $0.08 at 1080p. Kling v3 Pro costs $0.1232 with audio off, $0.1848 with audio on, and $0.2156 with audio and voice control."
+  ],
+  "significanceEn": "Developers can choose models that fit requirements such as speed, output quality, and cost at each stage of video generation, and combine them within applications. Enterprise teams can evaluate model quality, performance, and cost, while organizations with data residency requirements also need to review each model's processing and storage terms."
+}

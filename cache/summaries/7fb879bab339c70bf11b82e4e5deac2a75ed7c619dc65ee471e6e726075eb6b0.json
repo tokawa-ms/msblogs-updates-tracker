@@ -1,0 +1,20 @@
+{
+  "summary": "Microsoft AzureはIgnite 2026で、AIを自社の管理下で大規模に実行する基盤、エージェントによる近代化・運用、AIアプリ向けデータ機能を発表した。Azure Cobalt 200 VM、Azure HorizonDB、Fabric appsは一般提供開始となり、Fabric HorizonDBはパブリックプレビューで提供される。さらに、業務コンテキストをエージェントやアプリで統制・再利用するMicrosoft IQを導入する。",
+  "keyPoints": [
+    "Azure Cobalt 200 VMは一般提供開始。スケールアウト、クラウドネイティブ、エージェント型AI向けに設計され、Cobalt 100 VM比でCPU性能が最大50%向上するとMicrosoftは説明している。",
+    "Azure Catalystは、発見・計画・移行・近代化・コードインテリジェンスをまとめたエージェント型近代化の新しい体験。GitHub Copilot modernizationが計画を開発者のコード作業につなぐ。",
+    "Azure Copilotのデプロイエージェントは一般提供開始となり、自然言語の要件からクラウドワークロードをデプロイできる。Oracle・SAPへのAzure Workload Center対応は限定プレビューで、Azure Monitor health modelsは一般提供開始。",
+    "Azure HorizonDBはミッションクリティカル用途向けに一般提供、Fabric HorizonDBはパブリックプレビュー。Fabric appsも一般提供となり、Fabricの信頼できるデータを使ったアプリを構築できる。",
+    "Microsoft IQはWork IQ、Fabric IQ、Foundry IQ、Web IQなどと350超のコネクターをまとめ、業務知識を一元的に統制し、エージェントやアプリで再利用する基盤。ビジネスプラグインはFrontierプログラムの一部として利用可能。"
+  ],
+  "significance": "AI基盤を自ら管理したい組織は、モデルやワークロードの制御を保ちながら、インフラの構成・運用やセキュリティ対策の負担をAzureに委ねられる。ITチームや開発者は近代化と運用をエージェントで支援でき、業務コンテキストを統制して再利用することで、各エージェントが個別に知識を組み立て直す手間を減らせる。",
+  "summaryEn": "At Ignite 2026, Microsoft announced Azure capabilities for running AI at scale on infrastructure under customer control, agent-led modernization and operations, and data services for AI apps. Azure Cobalt 200 VMs, Azure HorizonDB, and Fabric apps are generally available, while Fabric HorizonDB is in public preview. Microsoft also introduced Microsoft IQ, which governs and reuses business context across agents and apps.",
+  "keyPointsEn": [
+    "Azure Cobalt 200 VMs are generally available. Designed for scale-out, cloud-native, and agentic AI workloads, they deliver up to 50% better CPU performance than Cobalt 100 VMs, according to Microsoft.",
+    "Azure Catalyst is a new agentic modernization experience that combines discovery, planning, migration, modernization, and code intelligence. GitHub Copilot modernization carries the plan into developers’ code work.",
+    "The Azure Copilot deployment agent is generally available and can deploy cloud workloads from natural-language requirements. Azure Workload Center support for Oracle and SAP is in limited preview, while Azure Monitor health models are generally available.",
+    "Azure HorizonDB is generally available for mission-critical workloads, while Fabric HorizonDB is in public preview. Fabric apps are also generally available, enabling apps built with trusted data in Fabric.",
+    "Microsoft IQ combines Work IQ, Fabric IQ, Foundry IQ, Web IQ, and more than 350 connectors to govern business knowledge centrally and reuse it across agents and apps. Business plugins are available as part of the Frontier program."
+  ],
+  "significanceEn": "Organizations that want to control their AI infrastructure can retain control over models and workloads while delegating infrastructure setup, operations, and security work to Azure. IT teams and developers can use agents to support modernization and operations, and governed reusable business context can reduce the need for each agent to assemble that knowledge independently."
+}

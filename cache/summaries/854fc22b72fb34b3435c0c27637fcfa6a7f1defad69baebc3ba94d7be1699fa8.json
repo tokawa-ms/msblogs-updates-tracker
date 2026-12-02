@@ -1,0 +1,18 @@
+{
+  "summary": "Azure Catalystは、エージェントを使ってアプリケーション、データ、インフラを一貫して近代化するソリューションとして紹介され、発見から計画、実行までを支援します。AzureではAKSとMicrosoft FoundryをつなぐAI実行基盤やエージェント向けの隔離・ネットワーク機能も拡充し、Windows Server 2028はパブリックプレビューとして発表されました。",
+  "keyPoints": [
+    "AKS向けAgent Sandbox拡張では、エージェント生成コードをセッションごとのVMレベル隔離環境で実行でき、起動を速める事前起動プールと、インフラ管理不要のサーバーレス विकल्पが提供されます。",
+    "Agent Gridはエージェントとモデル、ツール、データ、Azureサービス間の認証済み暗号化接続を提供し、IDベースのポリシーとデフォルト拒否のネットワーク隔離で通信先やアクセス先を制御します。",
+    "Azure Catalystには資産情報の分析、AIによるアプリ発見、近代化戦略とコスト比較、移行ウェーブ生成が追加され、アプリ、コンテナー、ストレージ、ネットワーク、データベースの実行を支援します。アプリとデータベースの同時近代化、およびBizTalkからAzure Logic Appsへの移行は新たなプレビューです。",
+    "Microsoftの事例として、Azure Catalystのエージェント型近代化によりMicrosoft QuantumとXboxはアプリ近代化を80%高速化し、Intuneは主要ライブラリを想定より75%速くアップグレードしたとされています。"
+  ],
+  "significance": "レガシーアプリや深い依存関係を抱え、開発者の手が足りず近代化が滞っている企業のIT・開発チームにとって、分析から実行までをエージェントでつなぐ方法が示されています。記事は、従来は数カ月から数年かかった作業を数週間から数日で行える場合があると説明していますが、これはベンダーによる説明です。",
+  "summaryEn": "Azure Catalyst is introduced as an agent-led solution for modernizing applications, data, and infrastructure, supporting the process from discovery and planning through execution. Azure is also expanding its AI runtime foundation connecting AKS and Microsoft Foundry, along with agent isolation and networking capabilities; Windows Server 2028 was announced in public preview.",
+  "keyPointsEn": [
+    "The Agent Sandbox extension for AKS runs agent-generated code in VM-level isolated environments for each session, with pre-warmed pools for faster startup and a serverless option that requires no infrastructure management.",
+    "Agent Grid provides authenticated, encrypted connections among agents, models, tools, data, and Azure services, while identity-based policies and default-deny network isolation control communications and access.",
+    "Azure Catalyst adds estate insights, AI-powered application discovery, modernization strategy and cost comparisons, and AI-generated migration waves, supporting execution across applications, containers, storage, networking, and databases. Modernizing applications and databases together, and migrating from BizTalk to Azure Logic Apps, are new previews.",
+    "Microsoft reports that agent-led modernization with Azure Catalyst made application modernization 80% faster for Microsoft Quantum and Xbox, while Intune upgraded a key library 75% faster than anticipated."
+  ],
+  "significanceEn": "For enterprise IT and development teams whose legacy applications and deep dependencies make modernization difficult amid limited developer capacity, the article presents an agent-based approach connecting analysis through execution. It says work that once took months or years can sometimes be completed in weeks or days; this is the vendor's characterization."
+}
