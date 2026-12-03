@@ -1,0 +1,20 @@
+{
+  "summary": "GitHubは、AI生成コードの脆弱性を開発中から継続して見つけ、修正につなげるため、ローカル変更のレビュー、プルリクエスト検査、未変更コードを含むリポジトリスキャンを組み合わせる方法を示した。Copilotの/security-review、CodeQLとAI Scanning、Standard AI Scanを用途別に使い分け、重大なリリースや監査向けのDeep Scanは現在プライベートプレビューとして紹介している。",
+  "keyPoints": [
+    "Copilotアプリ、Copilot CLI、VS CodeのCopilot Chatで/security-reviewを実行すると、プルリクエスト作成前にローカルの変更を対象に優先度付きの指摘と修正案が得られる。リポジトリ全体の監査ではなく、レビュー自体がコードを編集することもない。",
+    "プルリクエストではCodeQLを基盤にAI Scanningを補完的に使う。AI Scanningは、CodeQLの対象外の追加言語やビジネスロジック上の脆弱性も調査し、指摘には修正案が付く。",
+    "Standard AI Scanは、リポジトリへの書き込み権限がある利用者がデフォルトブランチに実行でき、CodeQLが対象とする言語と対象外の言語を調べる。結果はCodeQLアラートと同じバックログに表示され、CodeQLが同じ問題を検出済みなら重複は抑制される。",
+    "Deep ScanはMicrosoftのCodename MDASHを利用するプライベートプレビューで、リリーステストや監査など、より徹底した調査が必要な場面を想定している。CodeQL、Standard AI Scan、Deep Scanのアラートは同じバックログに集約され、エージェントによる自動修正はパートナーツールにも対応する。",
+    "GitHubの内部データでは、2026年1月から10月に2億件超の脆弱性を検出し、前年同期比で100%増加したとしている。"
+  ],
+  "significance": "AIエージェントが書いたコードを扱う開発者や、既存リポジトリを保守するチームは、変更前後と未変更コードを段階的に調べ、指摘の説明や修正作業を同じワークフローに集約できる。一方で、各検査を組み合わせてもコードベース全体の安全性を保証するものではないため、結果は確認・評価して修正につなげる必要がある。",
+  "summaryEn": "GitHub outlined a workflow for finding and addressing vulnerabilities in AI-generated code through local change reviews, pull request checks, and repository scans that also cover unchanged code. It describes using Copilot's /security-review, CodeQL with AI Scanning, and Standard AI Scan for different stages, and presents Deep Scan, currently in private preview, for high-attention situations such as major releases and audits.",
+  "keyPointsEn": [
+    "Running /security-review in the Copilot app, Copilot CLI, or Copilot Chat in VS Code provides prioritized findings and remediation suggestions for local changes before a pull request. It is not a full repository audit, and the review itself does not edit code.",
+    "Pull requests use CodeQL as a foundation, complemented by AI Scanning. AI Scanning can investigate additional languages outside CodeQL's coverage and business-logic vulnerabilities, and findings include suggested fixes.",
+    "Users with write access to a repository can run Standard AI Scan on its default branch to examine languages both within and outside CodeQL's coverage. Results appear in the same backlog as CodeQL alerts, and duplicates are suppressed when CodeQL already covers the same issue.",
+    "Deep Scan, powered by Microsoft's Codename MDASH, is in private preview and intended for more thorough investigations such as release testing and audits. Alerts from CodeQL, Standard AI Scan, and Deep Scan share a backlog, and agentic autofix also works with partner tools.",
+    "According to GitHub's internal data, it detected more than 200 million vulnerabilities from January to October 2026, a 100% year-over-year increase."
+  ],
+  "significanceEn": "Developers working with AI agents and teams maintaining existing repositories can examine changes and unchanged code in stages, while bringing explanations and remediation into the same workflow. However, the checks do not certify the safety of the entire codebase, so findings still need to be evaluated and reviewed fixes applied."
+}
