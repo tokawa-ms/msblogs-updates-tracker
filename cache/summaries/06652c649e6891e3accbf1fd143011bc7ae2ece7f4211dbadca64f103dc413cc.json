@@ -1,0 +1,16 @@
+{
+  "summary": "Power Platform Community Conference（PPCC）2026は、2026年10月27～29日にラスベガスのMGM Grandで開催される。Copilot、エージェント、アプリ、ワークフロー、データを業務プロセスでどう連携させ、統制・セキュリティやAIコスト管理を保ちながら活用するかを、講演や実習を通じて学ぶ。NFLの試合運営を支援するAIダッシュボードなど、実例も紹介される。",
+  "keyPoints": [
+    "開催は10月27～29日、会場はラスベガスのMGM Grand。10月27日の基調講演では、Copilot、エージェント、Power Platformの今後を取り上げる。",
+    "200超のセッションと24のハンズオン・ワークショップに加え、基調講演、製品トーク、円卓会議、認定プログラムなどを実施。エージェント設計、データ、セキュリティ、ガバナンスや、人による承認を含む業務プロセス構築を扱う。",
+    "NFLの事例では、Copilot StudioとPower Platformで構築したAI搭載のGame Ops Dashboardが、インシデント報告の標準化と長期的な運用学習を支援し、スタジアム運営をより一貫性のあるデータ主導型にしたと紹介される。"
+  ],
+  "significance": "業務プロセスの改善を担うビジネス担当者、開発者・ソリューション構築者、管理者やITリーダーが、AIを単独の工程に足すだけでなく、アプリ、データ、自動化、人の判断を含む一連の流れとして検討できる機会となる。記事では、統制やセキュリティを保った本番運用への準備も扱う。",
+  "summaryEn": "The Power Platform Community Conference (PPCC) 2026 will take place October 27–29 at the MGM Grand in Las Vegas. Sessions and workshops will explore how to connect Copilot, agents, apps, workflows, and data across business processes while addressing governance, security, and AI cost management. Examples include an AI dashboard supporting NFL game-day operations.",
+  "keyPointsEn": [
+    "The conference runs October 27–29 at the MGM Grand in Las Vegas. The October 27 opening keynote will cover what is next for Copilot, agents, and Power Platform.",
+    "The agenda includes more than 200 sessions and 24 hands-on workshops, as well as keynotes, product talks, roundtables, and certifications. Topics include agent design, data, security, governance, and building business processes with human approvals.",
+    "The NFL example features an AI-powered Game Ops Dashboard built with Copilot Studio and Power Platform. The article says it standardized incident reporting, supported long-term operational learning, and made stadium operations more consistent and data-driven."
+  ],
+  "significanceEn": "The conference gives business professionals, developers and solution builders, administrators, and IT leaders a chance to consider AI as part of an end-to-end process involving apps, data, automation, and human judgment, rather than as an addition to a single step. The article also highlights preparing agents for production while maintaining governance and security."
+}

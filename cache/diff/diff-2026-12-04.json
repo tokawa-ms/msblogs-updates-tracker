@@ -13,7 +13,7 @@
       "url": "https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-33-quality-improvements-across-agents-sidebar-and-sessions/",
       "published_at": "2026-12-02T22:30:25.000Z",
       "summary": "Intelligent Terminal v0.3.3301.0: Quality improvements across agents, sessions, and shells Intelligent Terminal v0.3.3301.0 has a clear focus on quality, with dozens of features, fixes, and improvements across agent status, session restoration, shell integration, the sidebar, and the Agent Pane. Agent warnings now stay accurate, windows return at their saved size, PowerShell integration avoids changing signed […]\nThe post Intelligent Terminal v0.3.33: Supporting OSC 7501, quality improvements across agents, sidebar and sessions appeared first on Windows Command Line.",
-      "fetched_at": "2026-12-03T22:02:10.343Z"
+      "fetched_at": "2026-12-04T11:29:09.722Z"
     },
     {
       "id": "a631707a165c2178",
@@ -23,7 +23,7 @@
       "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
       "published_at": "2026-12-02T18:30:34.000Z",
       "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.\nThe post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
-      "fetched_at": "2026-12-03T22:02:06.366Z"
+      "fetched_at": "2026-12-04T11:29:08.391Z"
     },
     {
       "id": "38743e726510bef0",
@@ -33,7 +33,7 @@
       "url": "https://www.microsoft.com/en-us/copilot/blog/2026/09/10/espc-2026-is-coming-to-amsterdam-bringing-microsoft-and-the-community-together/",
       "published_at": "2026-09-10T16:00:00.000Z",
       "summary": "Join Microsoft at ESPC 2026 in Amsterdam to explore the latest innovations in Microsoft 365, Copilot, agents, and AI.\nThe post ESPC 2026 is coming to Amsterdam: Bringing Microsoft and the community together appeared first on Microsoft Copilot Blog.",
-      "fetched_at": "2026-12-03T22:02:07.170Z"
+      "fetched_at": "2026-12-04T11:29:08.956Z"
     },
     {
       "id": "adf7f96060f51b6b",
@@ -43,7 +43,7 @@
       "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/build-apps-in-copilot-cowork-and-copilot-studio/",
       "published_at": "2026-09-10T15:00:00.000Z",
       "summary": "Create full-stack business apps through conversation, grounded in your data with app building in Copilot Cowork and Copilot Studio.\nThe post Build apps in Copilot Cowork and Copilot Studio appeared first on Microsoft Copilot Blog.",
-      "fetched_at": "2026-12-03T22:02:07.170Z"
+      "fetched_at": "2026-12-04T11:29:08.956Z"
     },
     {
       "id": "bdd72dc151c82c8e",
@@ -53,7 +53,7 @@
       "url": "https://www.microsoft.com/en-us/copilot/blog/2026/09/03/ppcc-2026-bringing-ai-and-your-business-processes-together/",
       "published_at": "2026-09-03T15:00:00.000Z",
       "summary": "Every enterprise runs on business processes, but it's the people that provide judgment, manage exceptions, and often connect systems that were never designed to work together.\nThe post PPCC 2026: Bringing AI and your business processes together appeared first on Microsoft Copilot Blog.",
-      "fetched_at": "2026-12-03T22:02:07.170Z"
+      "fetched_at": "2026-12-04T11:29:08.956Z"
     },
     {
       "id": "098e62ed9eaf8e76",
@@ -63,7 +63,7 @@
       "url": "https://www.microsoft.com/en-us/copilot/blog/2026/07/30/the-next-measure-of-ai-momentum-is-work-transformed/",
       "published_at": "2026-07-30T13:00:00.000Z",
       "summary": "In yesterday’s earnings call, we shared that Microsoft 365 Copilot has surpassed 30 million paid seats, with net seat adds more than doubling quarter over quarter.\nThe post The next measure of AI momentum is work transformed appeared first on Microsoft Copilot Blog.",
-      "fetched_at": "2026-12-03T22:02:07.170Z"
+      "fetched_at": "2026-12-04T11:29:08.956Z"
     },
     {
       "id": "ddcc2b8f74866cbf",
@@ -73,7 +73,7 @@
       "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance/",
       "published_at": "2026-06-25T13:00:00.000Z",
       "summary": "Plenty of AI tools claim to be built for finance; Microsoft 365 Copilot in Excel is proving it in practice.\nThe post Copilot in Excel: Built for the era of Frontier Finance appeared first on Microsoft Copilot Blog.",
-      "fetched_at": "2026-12-03T22:02:07.170Z"
+      "fetched_at": "2026-12-04T11:29:08.956Z"
     },
     {
       "id": "f8cf4ffc16bb6739",
@@ -83,7 +83,7 @@
       "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
       "published_at": "2026-12-03T18:08:41.000Z",
       "summary": "The post A philosopher’s take on AI: Responsibility must rest in human hands appeared first on Source.",
-      "fetched_at": "2026-12-03T22:02:10.153Z"
+      "fetched_at": "2026-12-04T11:29:09.631Z"
     }
   ],
   "by_source": {
@@ -105,7 +105,7 @@
           "url": "https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-33-quality-improvements-across-agents-sidebar-and-sessions/",
           "published_at": "2026-12-02T22:30:25.000Z",
           "summary": "Intelligent Terminal v0.3.3301.0: Quality improvements across agents, sessions, and shells Intelligent Terminal v0.3.3301.0 has a clear focus on quality, with dozens of features, fixes, and improvements across agent status, session restoration, shell integration, the sidebar, and the Agent Pane. Agent warnings now stay accurate, windows return at their saved size, PowerShell integration avoids changing signed […]\nThe post Intelligent Terminal v0.3.33: Supporting OSC 7501, quality improvements across agents, sidebar and sessions appeared first on Windows Command Line.",
-          "fetched_at": "2026-12-03T22:02:10.343Z"
+          "fetched_at": "2026-12-04T11:29:09.722Z"
         }
       ],
       "removed_articles": [
@@ -139,7 +139,7 @@
           "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
           "published_at": "2026-12-02T18:30:34.000Z",
           "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.\nThe post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
-          "fetched_at": "2026-12-03T22:02:06.366Z"
+          "fetched_at": "2026-12-04T11:29:08.391Z"
         }
       ],
       "removed_articles": [
@@ -167,7 +167,7 @@
           "url": "https://www.microsoft.com/en-us/copilot/blog/2026/09/10/espc-2026-is-coming-to-amsterdam-bringing-microsoft-and-the-community-together/",
           "published_at": "2026-09-10T16:00:00.000Z",
           "summary": "Join Microsoft at ESPC 2026 in Amsterdam to explore the latest innovations in Microsoft 365, Copilot, agents, and AI.\nThe post ESPC 2026 is coming to Amsterdam: Bringing Microsoft and the community together appeared first on Microsoft Copilot Blog.",
-          "fetched_at": "2026-12-03T22:02:07.170Z"
+          "fetched_at": "2026-12-04T11:29:08.956Z"
         },
         {
           "id": "adf7f96060f51b6b",
@@ -177,7 +177,7 @@
           "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/build-apps-in-copilot-cowork-and-copilot-studio/",
           "published_at": "2026-09-10T15:00:00.000Z",
           "summary": "Create full-stack business apps through conversation, grounded in your data with app building in Copilot Cowork and Copilot Studio.\nThe post Build apps in Copilot Cowork and Copilot Studio appeared first on Microsoft Copilot Blog.",
-          "fetched_at": "2026-12-03T22:02:07.170Z"
+          "fetched_at": "2026-12-04T11:29:08.956Z"
         },
         {
           "id": "bdd72dc151c82c8e",
@@ -187,7 +187,7 @@
           "url": "https://www.microsoft.com/en-us/copilot/blog/2026/09/03/ppcc-2026-bringing-ai-and-your-business-processes-together/",
           "published_at": "2026-09-03T15:00:00.000Z",
           "summary": "Every enterprise runs on business processes, but it's the people that provide judgment, manage exceptions, and often connect systems that were never designed to work together.\nThe post PPCC 2026: Bringing AI and your business processes together appeared first on Microsoft Copilot Blog.",
-          "fetched_at": "2026-12-03T22:02:07.170Z"
+          "fetched_at": "2026-12-04T11:29:08.956Z"
         },
         {
           "id": "098e62ed9eaf8e76",
@@ -197,7 +197,7 @@
           "url": "https://www.microsoft.com/en-us/copilot/blog/2026/07/30/the-next-measure-of-ai-momentum-is-work-transformed/",
           "published_at": "2026-07-30T13:00:00.000Z",
           "summary": "In yesterday’s earnings call, we shared that Microsoft 365 Copilot has surpassed 30 million paid seats, with net seat adds more than doubling quarter over quarter.\nThe post The next measure of AI momentum is work transformed appeared first on Microsoft Copilot Blog.",
-          "fetched_at": "2026-12-03T22:02:07.170Z"
+          "fetched_at": "2026-12-04T11:29:08.956Z"
         },
         {
           "id": "ddcc2b8f74866cbf",
@@ -207,7 +207,7 @@
           "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance/",
           "published_at": "2026-06-25T13:00:00.000Z",
           "summary": "Plenty of AI tools claim to be built for finance; Microsoft 365 Copilot in Excel is proving it in practice.\nThe post Copilot in Excel: Built for the era of Frontier Finance appeared first on Microsoft Copilot Blog.",
-          "fetched_at": "2026-12-03T22:02:07.170Z"
+          "fetched_at": "2026-12-04T11:29:08.956Z"
         }
       ],
       "removed_articles": [
@@ -275,7 +275,7 @@
           "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
           "published_at": "2026-12-03T18:08:41.000Z",
           "summary": "The post A philosopher’s take on AI: Responsibility must rest in human hands appeared first on Source.",
-          "fetched_at": "2026-12-03T22:02:10.153Z"
+          "fetched_at": "2026-12-04T11:29:09.631Z"
         }
       ],
       "removed_articles": [

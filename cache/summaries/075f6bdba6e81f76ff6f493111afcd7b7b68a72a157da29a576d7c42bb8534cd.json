@@ -1,0 +1,18 @@
+{
+  "summary": "Copilot CoworkとCopilot Studioに、自然言語でフルスタックの業務アプリを作る機能が導入される。Coworkでは/appスキルがMicrosoft Frontierプログラム経由で現在利用可能で、Studio版は今後1週間にパブリックプレビューとして順次展開される。アプリは組織データやコネクターに接続でき、公開後はMicrosoft 365管理センターで可視化・管理される。作成と実行は使用量ベースの課金モデルに従う。",
+  "keyPoints": [
+    "Copilot Studioではホーム画面から「App (Preview)」を選び、Coworkではチャットで/appスキルを呼び出して、業務上の目的、利用者、データ、必要な操作を説明する。生成後は自然言語で修正し、プレビューとコードを確認できる。",
+    "アプリはコネクターを使って業務データに接続し、Work IQで組織のコンテキストを利用できる。情報の表示だけでなく、Microsoft 365テナント境界内のシステムへの書き戻しにも対応する。",
+    "アプリはオープン標準を使ったフルスタック構成で、Git連携のソース管理、デプロイ段階、バージョン分離を利用できる。Microsoft EntraのIDや組織データ・コネクターポリシーは既定で尊重され、管理者はMicrosoft 365管理センターで公開済みアプリを確認・管理できる。",
+    "Coworkの/appスキルはMicrosoft Frontierプログラムへの参加で利用を開始できる。Copilot Studio内のアプリ作成は今後1週間にパブリックプレビューとして順次提供され、作成と実行には使用量ベースの課金モデルが適用される。"
+  ],
+  "significance": "自然言語で目的を示してアプリを作りたい情報労働者から、構造やコードを細かく扱う開発者までが利用対象となる。組織データや業務システムにつながるアプリを作る一方で、IT管理者は公開アプリの一覧と運用管理機能を通じて統制を保てる点が、企業での利用に関わる。",
+  "summaryEn": "Copilot Cowork and Copilot Studio are introducing natural-language creation of full-stack business apps. The /app skill is available now in Cowork through the Microsoft Frontier program, while the Studio experience is rolling out in public preview over the next week. Apps can connect to organizational data and connectors, and published apps are visible and manageable in the Microsoft 365 admin center. Building and running apps follows usage-based billing.",
+  "keyPointsEn": [
+    "In Copilot Studio, choose “App (Preview)” from the home screen; in Cowork, invoke the /app skill in chat. Describe the business outcome, users, data, and actions, then iterate in natural language and inspect the app preview and code.",
+    "Apps use connectors to access business data and can use Work IQ for organizational context. They can go beyond displaying information to take actions and write results back to systems within the Microsoft 365 tenant boundary.",
+    "The apps are full-stack and built on open standards, with options for Git-backed source control, deployment stages, and version isolation. Microsoft Entra identity and organizational data and connector policies are respected by default; administrators can view and manage published apps in the Microsoft 365 admin center.",
+    "The Cowork /app skill is available by joining the Microsoft Frontier program. App building within Copilot Studio is rolling out in public preview over the next week, and building and running apps follows usage-based billing."
+  ],
+  "significanceEn": "The experience is aimed at both information workers who want to build by describing an outcome and developers who need deeper control over app structure and code. While apps can connect to organizational data and business systems, IT administrators can retain oversight through the published-app inventory and operational controls."
+}
