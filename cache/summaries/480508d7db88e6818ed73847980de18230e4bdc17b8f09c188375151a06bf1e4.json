@@ -1,0 +1,18 @@
+{
+  "summary": "GitHub Copilot Fusionは、研究プレビューのProject HydraFusionから一般提供に移行し、すべてのCopilotプランで利用可能になりました。Standard、High、Maxの努力レベルを選ぶと、各ターンで使うモデルやワークフロー、推論の強さをFusionが決定します。独立評価のArtificial Analysis Coding Agent IndexではFusion Maxが17エージェント中1位となり、Claude CodeとClaude Opus 5.5（max）に比べ、タスク当たりのコストは約3分の1と報告されています。",
+  "keyPoints": [
+    "努力レベルはStandard、High、Maxの3種類です。記事では、日常的な編集や簡単な修正にはStandard、機能開発やデバッグにはHigh、大規模なリファクタリングや移行などにはMaxを挙げています。",
+    "Artificial Analysis Coding Agent Index v2.1ではFusion Maxが17エージェント中1位で、スコアは60、上位5エージェントの中でタスク当たりコストが最安の4.13ドルでした。",
+    "Terminal-Bench 4.1では解決率71.2%で1位となり、Claude Opus 5.5（max）またはClaude Fable 5.2（max）を5.4ポイント上回ったと記事は報告しています。評価費用はFusion Maxが2,000ドルで、比較対象はそれぞれ4,700ドルと16,500ドルでした。",
+    "利用するにはCopilotクライアントを更新し、モデル選択でCopilot Fusionと努力レベルを選びます。各モデルの標準料金で課金され、2026年12月31日までは有料Copilotプランでモデル費用が30%割引です。"
+  ],
+  "significance": "長く複数段階にわたるターミナル作業など、記事がFusion Maxの設計対象とするタスクに取り組む開発者は、報告された評価結果やコストを参考にできます。また、管理者はFusionが使えるモデルを指定でき、各プランはその制限に従うため、組織側のモデル選択管理も維持されます。",
+  "summaryEn": "GitHub Copilot Fusion has moved from the Project HydraFusion research preview to general availability on all Copilot plans. Users choose Standard, High, or Max, and Fusion selects the models, workflow, and reasoning effort for each turn. The article reports that Fusion Max ranked first among 17 agents in the independent Artificial Analysis Coding Agent Index and cost about one-third per task of Claude Code with Claude Opus 5.5 (max).",
+  "keyPointsEn": [
+    "Fusion offers Standard, High, and Max effort levels. The article suggests Standard for everyday edits and quick fixes, High for most feature work and debugging, and Max for long, multi-step work such as large refactors, migrations, and hard terminal tasks.",
+    "In Artificial Analysis Coding Agent Index v2.1, Fusion Max ranked first among 17 agents with a score of 60 and the lowest per-task cost among the top five, at $4.13.",
+    "The article reports that Fusion Max ranked first on Terminal-Bench 4.1 with a 71.2% resolution rate, 5.4 percentage points ahead of Claude Opus 5.5 (max) or Claude Fable 5.2 (max). Evaluation costs were $2,000 for Fusion Max, versus $4,700 and $16,500 for those comparisons.",
+    "To use Fusion, update the Copilot client, select Copilot Fusion in the model picker, and choose an effort level. Each model is billed at its standard rate; through December 31, 2026, paid Copilot plans receive 30% off those model costs."
+  ],
+  "significanceEn": "Developers working on long, multi-step terminal tasks—the work the article says Fusion Max targets—can consider the reported evaluation results and costs. Administrators can specify which models Fusion may use, and every plan follows that list, preserving organizational control over model selection."
+}

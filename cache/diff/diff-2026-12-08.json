@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-08",
+  "compared_with": "2026-12-07",
+  "source_count": 7,
+  "new_count": 2,
+  "removed_count": 2,
+  "new_articles": [
+    {
+      "id": "0a2a85308fd40890",
+      "source_id": "fabric-blog",
+      "source_name": "Microsoft Fabric Blog",
+      "title": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
+      "published_at": "2026-12-07T17:00:00.000Z",
+      "summary": "We're retiring standalone Power BI Copilot on January 15, 2027, in favor of Microsoft Copilot in Power BI and Microsoft Fabric (preview). We're expanding the preview to people without a Copilot Premium license so they can use Fabric IQ in the Power BI service to find reports and ask questions about their data. For more on why we're moving to Microsoft Copilot, read The future of conversational analytics in Fabric blog post.\r\nWe plan to end support for standalone Copilot from the web (including Power BI Home), Teams, and the Power BI mobile app. The January 15 retirement also includes app-scoped Copilot (preview), which you can open from a workspace app's navigation.\r\nAs part of this transition, we will retire the Approved for Copilot semantic model setting and its associated tenant and workspace setting Only show approved items in the standalone Copilot in Power BI experience, which were introduced for standalone Copilot. The retirement date will be announced later. Going forward, customers can use the Copilot and Microsoft’s MCP tools semantic model setting to control Copilot access for read-only users and whether semantic models and related reports appear in Copilot search results. \r\nWhich Copilot experience should I use?\r\n\n\nIf you useWhat to use next\nStandalone Power BI Copilot on the web, in Teams, or on mobileTry Microsoft Copilot in the Power BI service. Use Fabric IQ to find a supported report or ask a question about a Power BI semantic model.\nApp-scoped Copilot to ask questions across a workspace appTo ask about a particular report, open it in the app and use Copilot in the report.\n\n\r\nThis change does not affect any other Copilot experience, including Copilot in Power BI reports.\r\nWhat can I do with Microsoft Copilot?\r\nFigure: Select Copilot in the Power BI navigation to open Microsoft Copilot. Choose a suggested prompt or type your question in the Message Copilot box.\r\nFigure: Select Copilot in the Power BI navigation to open Microsoft Copilot. Choose a suggested prompt or type your question in the Message Copilot box.\r\nWith Starter (Basic), Fabric IQ is available only inside Power BI and Fabric. You can find a supported report by name, reference one by link or attachment, and ask follow-up questions about data in a Power BI semantic model. Starter doesn't include Work IQ.\r\nWith Copilot (Premium), you can also use Fabric IQ in the Microsoft Copilot app and on the web, and use Work IQ to bring emails, meetings, chats, and documents you have permission to access into the same conversation.\r\nYou still need permission and licensed access to the Power BI or Fabric content you use. Your Power BI license (such as Free, Pro, or Premium Per User) doesn't determine your Microsoft Copilot capabilities. This integration supports tenants with Pro-only workspaces and doesn't require a Premium workspace or Fabric (F SKU) capacity.\r\nLearn more about Starter (basic) and Copilot (Premium) capabilities.\r\nCopilot defaults change on December 18th, 2026\r\nStarting December 18, 2026, Microsoft Copilot in Power BI and Microsoft Fabric will be on by default, and standalone Power BI Copilot will be off by default. If your admin has already configured either tenant setting, that choice will stay in effect. Admins can turn standalone Copilot back on during the transition prior to its January 15 retirement.\r\nHow to prepare\r\nFor Fabric admins: In the Fabric admin portal, use the Users can access Microsoft Copilot in Power BI and Microsoft Fabric tenant setting to manage who can use the preview. Also check that Fabric data available in Microsoft Copilot is enabled.\r\nFor more information, review the Microsoft Copilot in Power BI and Microsoft Fabric FAQ for the transition timeline, licensing requirements, and admin guidance.",
+      "fetched_at": "2026-12-08T08:05:05.245Z"
+    },
+    {
+      "id": "a0bc238f53fc8d13",
+      "source_id": "github-blog",
+      "source_name": "GitHub Blog",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "published_at": "2026-12-07T16:54:29.000Z",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.\nThe post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog.",
+      "fetched_at": "2026-12-08T08:05:04.302Z"
+    }
+  ],
+  "by_source": {
+    "azure-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "commandline-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "fabric-blog": {
+      "new_count": 1,
+      "removed_count": 1,
+      "new_articles": [
+        {
+          "id": "0a2a85308fd40890",
+          "source_id": "fabric-blog",
+          "source_name": "Microsoft Fabric Blog",
+          "title": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
+          "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
+          "published_at": "2026-12-07T17:00:00.000Z",
+          "summary": "We're retiring standalone Power BI Copilot on January 15, 2027, in favor of Microsoft Copilot in Power BI and Microsoft Fabric (preview). We're expanding the preview to people without a Copilot Premium license so they can use Fabric IQ in the Power BI service to find reports and ask questions about their data. For more on why we're moving to Microsoft Copilot, read The future of conversational analytics in Fabric blog post.\r\nWe plan to end support for standalone Copilot from the web (including Power BI Home), Teams, and the Power BI mobile app. The January 15 retirement also includes app-scoped Copilot (preview), which you can open from a workspace app's navigation.\r\nAs part of this transition, we will retire the Approved for Copilot semantic model setting and its associated tenant and workspace setting Only show approved items in the standalone Copilot in Power BI experience, which were introduced for standalone Copilot. The retirement date will be announced later. Going forward, customers can use the Copilot and Microsoft’s MCP tools semantic model setting to control Copilot access for read-only users and whether semantic models and related reports appear in Copilot search results. \r\nWhich Copilot experience should I use?\r\n\n\nIf you useWhat to use next\nStandalone Power BI Copilot on the web, in Teams, or on mobileTry Microsoft Copilot in the Power BI service. Use Fabric IQ to find a supported report or ask a question about a Power BI semantic model.\nApp-scoped Copilot to ask questions across a workspace appTo ask about a particular report, open it in the app and use Copilot in the report.\n\n\r\nThis change does not affect any other Copilot experience, including Copilot in Power BI reports.\r\nWhat can I do with Microsoft Copilot?\r\nFigure: Select Copilot in the Power BI navigation to open Microsoft Copilot. Choose a suggested prompt or type your question in the Message Copilot box.\r\nFigure: Select Copilot in the Power BI navigation to open Microsoft Copilot. Choose a suggested prompt or type your question in the Message Copilot box.\r\nWith Starter (Basic), Fabric IQ is available only inside Power BI and Fabric. You can find a supported report by name, reference one by link or attachment, and ask follow-up questions about data in a Power BI semantic model. Starter doesn't include Work IQ.\r\nWith Copilot (Premium), you can also use Fabric IQ in the Microsoft Copilot app and on the web, and use Work IQ to bring emails, meetings, chats, and documents you have permission to access into the same conversation.\r\nYou still need permission and licensed access to the Power BI or Fabric content you use. Your Power BI license (such as Free, Pro, or Premium Per User) doesn't determine your Microsoft Copilot capabilities. This integration supports tenants with Pro-only workspaces and doesn't require a Premium workspace or Fabric (F SKU) capacity.\r\nLearn more about Starter (basic) and Copilot (Premium) capabilities.\r\nCopilot defaults change on December 18th, 2026\r\nStarting December 18, 2026, Microsoft Copilot in Power BI and Microsoft Fabric will be on by default, and standalone Power BI Copilot will be off by default. If your admin has already configured either tenant setting, that choice will stay in effect. Admins can turn standalone Copilot back on during the transition prior to its January 15 retirement.\r\nHow to prepare\r\nFor Fabric admins: In the Fabric admin portal, use the Users can access Microsoft Copilot in Power BI and Microsoft Fabric tenant setting to manage who can use the preview. Also check that Fabric data available in Microsoft Copilot is enabled.\r\nFor more information, review the Microsoft Copilot in Power BI and Microsoft Fabric FAQ for the transition timeline, licensing requirements, and admin guidance.",
+          "fetched_at": "2026-12-08T08:05:05.245Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "6beee04836421e95",
+          "source_id": "fabric-blog",
+          "source_name": "Microsoft Fabric Blog",
+          "title": "Edit your Power BI projects anywhere and reload them instantly in Power BI Desktop (Preview)",
+          "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Edit-your-Power-BI-projects-anywhere-and-reload-them-instantly/ba-p/5359136",
+          "published_at": "2026-08-18T17:00:00.000Z",
+          "summary": "Power BI Projects (PBIP) make reports and semantic models file-based, enabling source control, automation, and other developer workflows. You can edit those files directly in a code editor or through external tools. Until now, changes made outside of Power BI Desktop wouldn't appear until you restarted the application. With this update, Power BI Desktop detects those changes automatically, so there's no restart required.Edit anywhere and see changes immediatelyPower BI Desktop now detects changes made directly to PBIP files, regardless of whether those changes come from an editor, external tool, or automated process.When a PBIP file changes on disk, Desktop detects the update and prompts you to reload the latest version of your project. Apply external changes prompt in Power BI Desktop Selecting Apply external changes reloads the updated files into Power BI Desktop without restarting the application.This creates a much smoother experience when moving between Power BI Desktop and the tools you already use.Open your project directly in Visual Studio CodePower BI Desktop now includes an Open in VS Code option for PBIP projects.Selecting it launches Visual Studio Code with the project folder already loaded as the active workspace, giving you immediate access to report and semantic model files. Open Visual Studio Code entry point in Power BI DesktopBenefitsThese updates make it easier to use PBIP files with external tools and automated processes while continuing to work in Power BI Desktop.Typical scenarios include:Editing project files in Visual Studio Code.Updating files through scripts or automation.Working with AI-assisted development tools that modify PBIP artifacts.Get startedTrying it out is simple:Open a PBIP project in Power BI Desktop.Select Open in VS Code.Make a change to your project files and save it.Return to Power BI Desktop and select Apply external changes when prompted.You can now move seamlessly between Power BI Desktop and your editing tools, making it easier than ever to work with PBIP files wherever your workflow takes you.Explore the documentation to learn more about Power BI Projects (PBIP).",
+          "fetched_at": "2026-12-07T04:07:12.808Z"
+        }
+      ]
+    },
+    "github-blog": {
+      "new_count": 1,
+      "removed_count": 1,
+      "new_articles": [
+        {
+          "id": "a0bc238f53fc8d13",
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "published_at": "2026-12-07T16:54:29.000Z",
+          "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.\nThe post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog.",
+          "fetched_at": "2026-12-08T08:05:04.302Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "fdd50ca4a450e8ee",
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "title": "GitHub availability report: October 2026",
+          "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+          "published_at": "2026-11-13T00:20:16.000Z",
+          "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: October 2026 appeared first on The GitHub Blog.",
+          "fetched_at": "2026-12-07T04:07:11.686Z"
+        }
+      ]
+    },
+    "m365-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "microsoft-ai-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "vscode-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    }
+  },
+  "diff_result": true
+}
