@@ -1,0 +1,20 @@
+{
+  "summary": "GitHub.comは、独立して拡張できるAzure基盤への移行を進め、第二のAzureリージョンから本番トラフィックの提供を始めた。12月5日には中核データベース6基をAzure Central USへ同時移行し、本番MySQLプライマリ51基のうち46基がAzure上で稼働している。11月にはサービスの性能低下を招く5件のインシデントが発生し、GitHubは容量や障害時の対応力を高める取り組みを続けている。",
+  "keyPoints": [
+    "12月5日の移行後、Azure上で稼働する本番MySQLプライマリは51基中46基となり、11月初めの32基から増加した。残る5基のうち4基は12月中、Gitストレージを支える最後の1基は1月に移行する予定。",
+    "East US 3は12月1日に初めて本番トラフィックを処理した。現状はGitHub.comのトラフィックの約1％で読み取り要求のみを扱い、年末までに読み取りトラフィックの約30％に拡大する計画。",
+    "11月9日のGitHub Actions障害では、最悪時にワークフロー実行の65％が影響を受けた。新リージョンのレート制限と容量が不十分な状態で、サービスの再試行が負荷を増やしたことが原因で、GitHubは移行前の容量確認を強化し、該当するエラーで再試行を抑制する対応を進めている。",
+    "11月25日のGitHub Copilot障害では、エディターのインライン補完とNext Edit Suggestionsの要求の平均34.2％、最大51.6％が失敗した。モデルプロバイダーの設定変更で未対応機能が有効になったことが原因で、今後は変更を段階的に適用して各段階で確認する。",
+    "11月25日のデータベースプロキシ障害では、GitHub.comへの要求の平均3.92％、API要求の平均2.09％が失敗し、ピーク時はそれぞれ17.3％、4.4％に達した。GitHubは接続を待つ要求の保持時間を短縮し、プロキシの処理能力を増やすなどの対策を実施した。"
+  ],
+  "significance": "Azure基盤の拡張と第二リージョンの利用は、増え続けるGitHub.comのトラフィックを処理し、障害時の対応力を高める取り組みとして、GitHubの利用者に関係する。一方、11月の障害ではActionsやCopilotなどで実際に失敗や遅延が生じており、インフラ移行後も新たな容量上限や障害要因への対応が必要だと報告されている。",
+  "summaryEn": "GitHub.com is continuing its move to independently scalable Azure infrastructure and has begun serving production traffic from a second Azure region. On December 5, it moved six core databases to Azure Central US; 46 of its 51 production MySQL primaries now run on Azure. Five incidents degraded services in November, and GitHub says it is continuing work to improve capacity and incident response.",
+  "keyPointsEn": [
+    "After the December 5 migration, 46 of 51 production MySQL primaries ran on Azure, up from 32 at the start of November. Four of the remaining five are planned to move in December, and the final one, which supports Git storage, is expected to move in January.",
+    "East US 3 served production traffic for the first time on December 1. It currently handles about 1% of GitHub.com traffic and read requests only; GitHub plans to grow it to about 30% of read traffic by year end.",
+    "In the November 9 GitHub Actions incident, up to 65% of workflow runs were affected. Insufficient rate limits and capacity in the new region, combined with service retries that added load, caused the issue. GitHub is strengthening pre-migration capacity checks and working to back off retries for these errors.",
+    "In the November 25 GitHub Copilot incident, an average of 34.2% of requests for editor inline completions and Next Edit Suggestions failed, peaking at 51.6%. A model-provider setting unintentionally enabled an unsupported feature; GitHub plans to apply provider-account changes in stages and verify each stage.",
+    "In the November 25 database proxy incident, an average of 3.92% of requests to GitHub.com and 2.09% of API requests failed, peaking at 17.3% and 4.4%, respectively. GitHub shortened how long proxies hold requests waiting for connections and added proxy processing capacity, among other measures."
+  ],
+  "significanceEn": "Expanding the Azure footprint and using a second region are relevant to GitHub users because these efforts address growing GitHub.com traffic and aim to improve response to outages. At the same time, November incidents caused failures and delays in services including Actions and Copilot, and GitHub reports that it still needs to address new capacity limits and failure modes introduced by the infrastructure transition."
+}
