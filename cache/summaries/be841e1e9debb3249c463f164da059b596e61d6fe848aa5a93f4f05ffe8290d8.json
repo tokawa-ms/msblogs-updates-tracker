@@ -1,0 +1,18 @@
+{
+  "summary": "VS Code Sweeperは、VS Codeの未解決IssueをAIでレビューしてクローズ候補を提案する段階から、追加審査を通過した一部をボットが自動クローズする運用へ進んだ。2026年6月末から段階導入し、25,000件超をレビュー、約3,300件を提案し、ボットは約670件を閉じた。信頼度スコアだけでは誤りを防げないと分かり、別モデルの再審査や人による返信確認などを組み合わせている。",
+  "keyPoints": [
+    "クローズ提案の約3分の4は最終的に閉じられ、エンジニアによる対応が中心だった。既知の誤クローズは計6件で、そのうち1件はボットによるものだった。",
+    "ボットがクローズするには、別モデルの再審査で提案が確認され、エンジニアが提案を取り下げておらず、レビュー後にIssueへ変更がないことが必要。mainで実装済みとする場合は、修正が安定版2リリースで利用可能になっていることなど、追加条件もある。",
+    "信頼度0.9以上でも提案の少なくとも5件に1件は誤りで、0.95の提案も0.9と同程度に誤っていた。異なるモデルによる再審査を導入し、意見に依存するクローズ理由はエンジニアの判断に残している。",
+    "ボットが閉じたIssueに外部から返信があれば、チームメンバーがすべて確認し、誤りなら再オープンする。これまで約670件の自動クローズに13件の返信があり、1件が誤りとして再オープンされた。"
+  ],
+  "significance": "大量の古いIssueを確認する作業を支援しつつ、誤クローズで報告者が離れてしまう懸念に対処する運用である。高い信頼度でも誤りがあり、既知の誤クローズ数も実際のエラー率ではないため、再審査・自動クローズ前の条件確認・返信後の人手確認を重ねている。誤りだと思う報告者はIssueに返信でき、チームが確認する。",
+  "summaryEn": "VS Code Sweeper has moved from using AI to propose closures for open VS Code issues to having a bot automatically close some proposals that pass a second review. Rolled out in stages from late June 2026, it reviewed more than 25,000 issues, proposed closing about 3,300, and the bot closed about 670. Because confidence scores alone did not prevent errors, the process combines a second model review with checks and human review of replies.",
+  "keyPointsEn": [
+    "About three-quarters of the closure proposals were eventually closed, mostly by engineers. Six known closures were wrong, including one made by the bot.",
+    "For the bot to close an issue, a second model must confirm the proposal, an engineer must not have removed it, and the issue must not have changed since review. Proposals claiming a fix is implemented on main have additional conditions, including that the fix has been available in two stable releases.",
+    "At least one in five proposals with confidence scores of 0.9 or higher was wrong, and proposals scored 0.95 were wrong as often as those scored 0.9. The team added review by a different model and leaves closure reasons based on opinion to engineers.",
+    "A team member reads every external reply to an issue closed by the bot and reopens it if the closure was wrong. Of about 670 bot closures so far, 13 received replies and one was reopened as incorrect."
+  ],
+  "significanceEn": "The system helps review a large backlog of old issues while addressing the concern that an incorrect closure could discourage reporters from filing issues. Since even high-confidence proposals can be wrong and the known number of incorrect closures is not the actual error rate, the process combines a second review, checks before automatic closure, and human review of replies. Reporters who believe a closure was wrong can reply on the issue for the team to review."
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "Power BI Desktopでは、Power BI Project（PBIP）向けにVS Codeへ直接移行できる「Open in VS Code」機能が追加されました。GitHub CopilotとPower BI Authoringプラグインを起動し、セマンティックモデルやレポートページの作成・編集を支援できます。利用時には現在のレポートとセマンティックモデルのコンテキストが引き継がれます。",
+  "keyPoints": [
+    "PBIPを開いたユーザーは、DesktopのHomeリボンまたはプロジェクト名のフライアウトから「Open in VS Code」を選択し、GitHub CopilotおよびPower BI Authoringプラグインを使って現在のプロジェクトを開けます。",
+    "利用にはVS Code、GitHub Copilotへのアクセス、および組織ポリシー上の適切な権限が必要です。プラグインが未導入の場合は、初回使用時にインストール案内が表示されます。",
+    "対象はPBIPで、PBIXファイルの場合はPower BI Projectとして保存する必要があります。GitHub Copilotには既存フィールドとレポートテーマを使ったビジュアル追加などを依頼できます。"
+  ],
+  "significance": "この機能は、PBIPを使うDesktopユーザーがVS CodeとGitHub Copilotへスムーズに移行し、レポートやセマンティックモデルの編集作業を行う場合に関連します。現在のプロジェクトコンテキストが引き継がれることで、開始時に同じプロジェクトを再選択する手間が省けます。",
+  "summaryEn": "Power BI Desktop now adds an Open in VS Code entry for Power BI Projects (PBIPs), allowing users to launch the current project with GitHub Copilot and the Power BI Authoring plugin. The plugin helps create and edit semantic models and report pages. The current report and semantic model context is carried into the launched experience.",
+  "keyPointsEn": [
+    "Users with a PBIP and VS Code can select Open in VS Code from the Desktop Home ribbon or project-name flyout to open the project with GitHub Copilot and the Power BI Authoring plugin.",
+    "Use requires VS Code, GitHub Copilot access, and appropriate organization policy permissions. The first use guides installation of the authoring plugin if it is not already installed.",
+    "The experience is available for PBIPs; PBIX files must be saved as a Power BI Project. Users can ask GitHub Copilot to add visuals using existing model fields and the report theme."
+  ],
+  "significanceEn": "This update connects Desktop PBIP workflows with VS Code and GitHub Copilot for users creating or editing reports and semantic models. It carries the current project context into the launched experience, so users do not need to reselect the same project at startup."
+}

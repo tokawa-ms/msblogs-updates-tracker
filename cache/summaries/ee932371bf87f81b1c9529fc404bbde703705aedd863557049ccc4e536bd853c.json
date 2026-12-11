@@ -1,0 +1,18 @@
+{
+  "summary": "GitHubは2026年12月10日に、2026年5月18日に発生した社内リポジトリの窃取事案について最終更新を公表した。攻撃者はNx Console v18.95.0経由で従業員のGitHub CLI OAuthトークンを奪取し、約4,300の社内プライベートリポジトリをコピーするとともに、11の社内リポジトリで不正なActionsワークフローを実行した。顧客の企業・組織・リポジトリへのアクセスは確認されず、顧客システムへの直接的な影響はないが、一部の社内リポジトリには顧客提供の運用・管理情報が含まれており、影響を受けた企業顧客には通知された。",
+  "keyPoints": [
+    "攻撃は2026年5月18日15:21 UTCに開始し、後続の不正ワークフローや機密取得に使われたトークン・ボット認証情報を通じて、約4,300の社内リポジトリが窃取された。自動検知は16:45 UTCに発火し、インシデント対応チームは17:58 UTCに対応を開始した。",
+    "悪意あるv18.95.0のNx Consoleは開発環境から認証情報を収集するよう設計され、従業員のデバイスでは自動更新によって導入された。攻撃者は約16:48から17:47 UTCにかけてリポジトリをダウンロードし、さらにボット認証情報を利用した。",
+    "GitHubは当該事案を2026年5月23日時点で封じ込め済みとし、顧客リポジトリや企業データへのアクセス証拠は確認できなかった。一方、社内リポジトリに含まれていた限定的な顧客提供情報として氏名や業務連絡先などが確認され、該当企業には通知した。",
+    "多くの顧客は対応不要だが、GitHubから通知を受けた組織は案内に従う必要がある。GitHub Enterprise Server管理者は2026年5月26日の案内に従ってGPG公開鍵をローテーションし、Nx Console利用者はv18.95.0が導入されていないことを確認する。導入されていた場合はNxのアドバイザリに従い、マシン上で利用可能だった認証情報をローテーションする。"
+  ],
+  "significance": "顧客システムやリポジトリが直接侵害されたという証拠は確認されていないものの、社内リポジトリに保存されていた顧客提供情報の一部が第三者から閲覧された点で、通知を受けた企業顧客には影響があります。また、GitHub Enterprise Server管理者とNx Console利用者は、鍵や認証情報のローテーション確認という具体的な対応が必要になります。さらに、本事案は、エディター拡張機能やSlack連携の認証情報管理、ワークフローログの改ざん耐性を強化するための教訓を示しています。",
+  "summaryEn": "GitHub published an update on December 10, 2026 about an incident on May 18, 2026 in which an attacker stole a GitHub CLI OAuth token via malicious Nx Console v18.95.0 and used it to copy about 4,300 internal repositories and run unauthorized workflows in 11 internal repositories. GitHub found no evidence of access to customer enterprises, organizations, or repositories, but determined that some customer-provided operational and administrative information existed in internal repositories and notified affected enterprise customers.",
+  "keyPointsEn": [
+    "The attack began at 15:21 UTC on May 18, 2026 and led to the theft of about 4,300 internal repositories through stolen tokens and bot credentials; automated detection fired at 16:45 UTC, and the incident response team began at 17:58 UTC.",
+    "Malicious Nx Console v18.95.0 was designed to collect credentials and was installed through automatic updates on an employee device. The attacker downloaded repositories from about 16:48 to 17:47 UTC and also used bot credentials.",
+    "GitHub says the incident was contained as of May 23, 2026 and found no evidence of access to customer repositories or enterprise data. It did find limited customer-provided information, including names and business contact details, in internal repositories and notified affected companies.",
+    "Most customers need take no action, but those notified should follow GitHub's guidance. GitHub Enterprise Server administrators should rotate GPG public keys under the May 26, 2026 guidance, and Nx Console users should verify that v18.95.0 was never installed, with credential rotation if it was."
+  ],
+  "significanceEn": "The evidence does not show direct compromise of customer systems or repositories, but affected enterprise customers are impacted because limited customer-provided information was found in GitHub-owned internal repositories. GitHub Enterprise Server administrators and Nx Console users may need to verify keys and credentials, while GitHub and other teams are being prompted to strengthen controls around editor extensions and Slack integrations."
+}
