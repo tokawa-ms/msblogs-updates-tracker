@@ -1,0 +1,20 @@
+{
+  "summary": "Azure StorageはIgnite 2026で、AIの学習・推論・エージェントからクラウドネイティブ分析、ミッションクリティカル用途までを対象に、性能、容量拡張、データ共有、復旧機能を拡充した。Blob TurboやRDMA、認証・キャッシュ機能などにはプレビューが含まれ、一般提供済みの機能とは区別されている。Azure Managed Lustre、Elastic SAN、Azure Files・Disksにも更新があり、移行評価やパートナー連携も紹介された。",
+  "keyPoints": [
+    "AI向けのBlob Storage Turbo Tierはプレビューで、SSD性能を既存の汎用v2アカウントに同じAPI・エンドポイント・名前空間で追加する。Blob over RDMAもプレビューで、社内テストでは転送量あたりのCPU使用量を最大95％削減し、転送速度は最大6倍だった。",
+    "AI向けデータアクセスでは、Apache Arrowを使うList Blobsが最大25倍高速、クライアントCPU使用量が最大15分の1となる。短期・スコープ限定のセッション認証はプレビュー、user delegation SASはGAで、分散キャッシュの測定例ではモデル取得時間が55秒から16.3秒に短縮された。",
+    "Azure Managed Lustreは単一名前空間で最大120 PiB、最大2.5 TB/s（従来上限のおよそ5倍）に対応する。オンライン拡張はGAで、リバランシングとAKS対応はプレビュー。",
+    "Elastic SAN Next Generationはプレビューで、容量と性能を独立して拡張でき、1つのSANあたり最大1 PiB、400万IOPS、合計160 GB/sを想定する。ADLSではVectored readにより、Microsoftのテストでクエリが9〜12％高速化した。",
+    "ミッションクリティカル用途では、Azure DisksのPremium SSD v2・Ultra Disk向けVM復元ポイントからの即時アクセスがGAとなり、複数ディスクの整合性スナップショットなどはプレビュー。Azure Files Scale Performanceもプレビューで、共有あたり最大1 PiB、100万IOPS、20 GiB/sに拡張する。移行面ではAzure Storage Moverが複数のオンプレミス・クラウドストレージからのエージェントレス移行に対応し、ツールの追加費用はない。"
+  ],
+  "significance": "GPUを使うAI学習・推論やエージェントの開発者は、データ供給、検索、永続的な状態管理に関わる機能を利用できる。共有データを扱う分析基盤や、停止・復旧の影響を抑えたい業務システムにも、独立した拡張、容量増強、復元機能が関係する。記事では用途ごとの要求を示しつつ、プレビューとGAを分けている。",
+  "summaryEn": "At Ignite 2026, Azure Storage expanded performance, capacity scaling, data sharing, and recovery capabilities for AI training, inference, and agents, as well as cloud-native analytics and mission-critical workloads. Blob Turbo, RDMA, and several authentication and caching features include previews and are distinguished from generally available features. The announcements also covered Azure Managed Lustre, Elastic SAN, Azure Files and Disks, migration assessments, and partner offerings.",
+  "keyPointsEn": [
+    "Azure Blob Storage Turbo Tier is in preview and adds SSD-backed performance to an existing general-purpose v2 account with the same API, endpoint, and namespace. Blob over RDMA is also in preview; internal testing showed up to 95% less CPU per transferred gigabyte and up to six times faster transfers.",
+    "For AI data access, List Blobs using Apache Arrow is up to 25 times faster with up to 15 times lower client CPU. Session-based authentication is in preview, user delegation SAS is generally available, and a measured distributed-cache scenario reduced model-fetch time from 55 to 16.3 seconds.",
+    "Azure Managed Lustre supports up to 120 PiB in one namespace and up to 2.5 TB/s, about five times the previous limit. Online expansion is generally available; rebalancing and AKS support are in preview.",
+    "Elastic SAN Next Generation is in preview and allows capacity and performance to scale independently, with a design target of up to 1 PiB, 4 million IOPS, and 160 GB/s per SAN. For ADLS, Microsoft testing found Vectored read made queries 9–12% faster.",
+    "For mission-critical workloads, instant access to Azure Disks Premium SSD v2 and Ultra Disk restores through VM restore points is generally available, while features such as multi-disk crash-consistent snapshots are in preview. Azure Files Scale Performance is also in preview, scaling each share up to 1 PiB, 1 million IOPS, and 20 GiB/s. Azure Storage Mover supports agentless migration from multiple on-premises and cloud storage sources, with no additional tooling cost."
+  ],
+  "significanceEn": "Developers of GPU-based AI training and inference and agent applications can use capabilities for data delivery, retrieval, and durable state. The independent scaling, capacity increases, and recovery features also matter to analytics platforms that share data and business systems where downtime or recovery has an impact. The article describes requirements by workload and distinguishes preview features from generally available ones."
+}
