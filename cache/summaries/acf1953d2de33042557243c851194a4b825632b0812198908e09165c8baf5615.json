@@ -1,0 +1,16 @@
+{
+  "summary": "MicrosoftはMicrosoft Ignite 2026で、Azure上のエージェントやAIアプリケーションに対し、コスト、利用状況、運用シグナルを継続的に結び付けて最適化するFinOps／AIOps機能群を発表した。計画時のコスト見積もり、稼働後の異常調査、自動提案のレビューまでを支援し、人が実行判断を制御することが示された。Agent 365 Business Analyticsは現在Frontierプレビューであり、Microsoft Foundryのモデルルーティングも紹介された。",
+  "keyPoints": [
+    "Azure Resource Manager MCP Serverの新しいFinOps機能では、GitHub Copilotなどのコーディングエージェントがデプロイコストの見積もり、AKS支出の調査、節約機会の発見を行える。設計段階でコストと実装判断を一緒に検討できる。",
+    "稼働中のワークロードでは、Azure CopilotがCost Analysisから現在の範囲や期間を引き継いで支出調査を支援し、Azure SRE Agentが定期的なコストレビューや異常調査を実施する。IgniteではTeamsへの週次レポートが例示された。",
+    "MicrosoftがForrester Consultingに委託した調査で、年額Azure支出1000万ドルの複合企業モデルは、クラウド基盤支出を22%、AI支出を20%削減し、投資回収期間は6か月未満とされた。クラウドコスト管理に費やす時間も50%減少するとした。"
+  ],
+  "significance": "開発者、FinOps担当者、運用担当者は、コスト削減案を性能・冗長性・セキュリティの観点と併せて評価でき、Azure上のAIワークロードを日常的に最適化する。特に支出急増時に関連リソースやリスクを特定しやすくなる一方、記事の数値はForrester Consultingによる委託調査を基づく複合企業モデルであり、すべての組織での実績を保証するものではない。",
+  "summaryEn": "At Microsoft Ignite 2026, Microsoft announced a FinOps and AIOps capability set that continuously connects cost, usage, and operational signals for agents and AI applications on Azure. It supports cost estimation during planning, anomaly investigation after deployment, and review of automated recommendations, while people retain control of execution decisions. Agent 365 Business Analytics was described as being in Frontier preview, and Microsoft also presented model routing in Microsoft Foundry.",
+  "keyPointsEn": [
+    "New FinOps capabilities in the Azure Resource Manager MCP Server let GitHub Copilot and other coding agents estimate deployment costs, investigate AKS spending, and identify savings opportunities, allowing cost and implementation decisions to be considered together during design.",
+    "For running workloads, Azure Copilot carries the current scope and timeframe from Cost Analysis into spending investigations, while Azure SRE Agent performs scheduled cost reviews and anomaly investigations; Ignite demonstrated a weekly Microsoft Teams report.",
+    "A study commissioned by Microsoft and conducted by Forrester Consulting modeled a composite organization spending $10 million annually on Azure and found 22% lower cloud infrastructure spending and 20% lower AI spending, with payback in under six months and 50% less time spent on cloud cost management."
+  ],
+  "significanceEn": "Developers, FinOps practitioners, and operations teams can evaluate cost-saving proposals alongside performance, redundancy, and security considerations, making it easier to optimize Azure AI workloads in everyday operations. The article's modeled figures come from a Microsoft-commissioned Forrester Consulting study and do not independently establish results for every organization."
+}

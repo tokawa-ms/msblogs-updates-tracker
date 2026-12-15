@@ -1,0 +1,20 @@
+{
+  "summary": "MicrosoftはIgnite 2026で、Azure Local上のローカルAI、データサービス、機密コンピューティング、GitHub Enterprise Localを拡充し、機能ごとに一般提供、プレビュー、今後のプレビュー予定を示した。対応するAzure Local環境では、接続型から切断型への運用移行をインフラ再展開やデータ移行なしで行える機能も発表した。産業分野ではAzure IoT Operationsなどで運用データを活用する機能を発表し、顧客事例や導入パートナーの取り組みも紹介した。",
+  "keyPoints": [
+    "Foundry LocalはAzure Localで一般提供となり、対応する切断環境を含め、データの近くでAIモデルを評価・実行できる。Agentic Retrievalはローカルでの取り込み・索引作成・検索を可能にし、Agent Serviceはプレビューとして、各組織の環境内でエージェントを構築・オーケストレーションできる。",
+    "Azure Localは大規模なマルチGPU推論・エージェント処理への対応を拡大し、Dell、HPE、Lenovoの検証済みシステムを選べるようになる。AMD SEV-SNP搭載の機密VMは対応ハードウェア構成で一般提供、機密GPUは近日パブリックプレビュー、Intel TDX機密VMは翌年初頭にプレビュー予定。",
+    "データサービスではSQL ServerがAzure Localで接続・切断環境向けに一般提供となり、DocumentDBとBlob Storageはプレビュー。GitHub Enterprise Localも一般提供となり、リポジトリ、CI/CDワークフロー、開発成果物を組織の境界内に保持できる。接続環境ではローカルリポジトリでCopilotを、切断環境ではFoundry LocalのモデルでAI支援開発を利用できる。",
+    "対応するAzure接続型Azure Local環境は、インフラを再展開したりデータを移行したりせず、ローカル管理の切断運用へ移行できる。仮想マシン、AKSクラスター、アプリケーション、ストレージはそのまま残り、管理プレーンがローカルのものに切り替わる。",
+    "産業AIでは4つの関連機能領域の進展を発表。UnileverがMicrosoftなどと工場全体のデジタルツインを構築し、EcopetrolはAzure IoT OperationsとMicrosoft Fabricでエッジからクラウドへのデータ基盤を整備中と紹介した。Azure Localの設計・導入・運用の専門性を認定するパートナー向け専門領域も開始した。"
+  ],
+  "significance": "機密データや重要システムを扱い、接続が限られる組織にとって、AIをデータの近くで動かしながら運用を継続する選択肢が広がる。製造などの現場では、IT部門がポリシーを管理しつつ、運用担当者が安全や生産環境の制御を保てる仕組みとして位置付けられている。",
+  "summaryEn": "At Microsoft Ignite 2026, Microsoft expanded local AI, data services, confidential computing, and GitHub Enterprise Local on Azure Local, with availability varying by feature. It also announced a way for supported Azure-connected Azure Local deployments to move to disconnected operations without redeploying infrastructure or migrating data. For industry, it announced new ways to use operational data through Azure IoT Operations and related capabilities, and highlighted customer examples and partner efforts.",
+  "keyPointsEn": [
+    "Foundry Local is generally available on Azure Local, enabling evaluation and execution of AI models near data, including in supported disconnected environments. Agentic Retrieval enables local ingestion, indexing, and search; Agent Service is in preview for building and orchestrating agents within an organization’s environment.",
+    "Azure Local is expanding support for large-scale multi-GPU inference and agent workloads, with validated systems from Dell, HPE, and Lenovo becoming available. AMD SEV-SNP confidential VMs are generally available on supported hardware; confidential GPUs are coming soon to public preview, and Intel TDX confidential VMs are expected in preview early next year.",
+    "SQL Server is generally available on Azure Local for connected and disconnected environments, while DocumentDB and Blob Storage are in preview. GitHub Enterprise Local is also generally available, keeping repositories, CI/CD workflows, and development artifacts within the organization’s boundaries. Developers can use Copilot with locally hosted repositories in connected environments and Foundry Local models for AI-assisted development in disconnected environments.",
+    "Supported Azure-connected Azure Local deployments can transition to locally managed disconnected operations without redeploying infrastructure or migrating data. Virtual machines, AKS clusters, applications, and storage remain in place as management moves to a local control plane.",
+    "Microsoft announced advances across four connected industrial AI capability areas. It highlighted Unilever’s digital twin of an entire factory, built with Microsoft and partners, and Ecopetrol’s use of Azure IoT Operations and Microsoft Fabric to develop an edge-to-cloud data foundation. It also launched a partner specialization recognizing expertise in designing, deploying, and operating Azure Local solutions."
+  ],
+  "significanceEn": "Organizations handling sensitive data or critical systems with limited connectivity gain more options to run AI close to their data while continuing operations. In manufacturing and other operational environments, the approach is presented as allowing IT teams to manage policies while operational staff retain control of safety and production environments."
+}
