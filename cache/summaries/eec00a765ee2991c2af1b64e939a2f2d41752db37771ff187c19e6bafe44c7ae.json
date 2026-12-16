@@ -1,0 +1,18 @@
+{
+  "summary": "MicrosoftはMicrosoft Ignite 2026で、Azure Cobalt 200搭載仮想マシンの一般提供開始を発表した。Cobalt 100比で最大50%性能向上とされ、現在14リージョンで利用でき、2026年末までに23リージョンへ拡大する。クラウドネイティブ、データ集約型、エージェント型AI向けに設計され、132コアのArm Neoverse V3 SoCや最新Azure Boostを採用している。",
+  "keyPoints": [
+    "一般提供は2026年のMicrosoft Igniteで発表され、現在14リージョンで利用可能で、2026年末までに23リージョンへ拡大予定である。",
+    "Microsoftのベンチマークでは、Web処理で最大1.5倍、Javaで1.6倍、AIエージェントのツール実行で1.5倍、データベースで1.9倍、EDAでは最大4.15倍の性能向上をCobalt 100比で示している。",
+    "Cobalt 200は132個のArm Neoverse V3コアを搭載し、一定周波数のDeterministic Modeと最大3.6GHzのOpportunistic Modeを選択できる。",
+    "一般目的、メモリ最適化、メモリ大容量、高速ローカルストレージ向けを含む五つのVMシリーズを提供する。新しいMpsv4はvCPU当たり16GiB、Lpsv5は最大23TBのローカルNVMeを備える。"
+  ],
+  "significance": "Amadeus、Databricks、InMobi、OpenAI、Snowflakeなどの顧客や、エージェント型AI、データベース、開発、メディア処理、ゲームを扱うチームにとって、これらの改善は処理速度、待ち時間、利用効率に影響する。MicrosoftはCobalt 100からの移行を追加の性能や新しいVMファミリーが必要な場合の選択肢としているが、記事には価格やリージョン以外の移行要件は示されていない。",
+  "summaryEn": "Microsoft announced the general availability of Azure Cobalt 200-based virtual machines at Microsoft Ignite 2026. They are marketed as delivering up to 50% better performance than Cobalt 100, are currently available in 14 regions, and are expected to expand to 23 regions by the end of 2026. The VMs are designed for cloud-native, data-intensive, and agentic AI workloads and use a 132-core Arm Neoverse V3 SoC with Azure Boost.",
+  "keyPointsEn": [
+    "General availability was announced at Microsoft Ignite 2026. The VMs are available today in 14 Azure regions and are scheduled to expand to 23 regions by the end of 2026.",
+    "Microsoft’s benchmarking reported Cobalt 200 performance gains over Cobalt 100 of up to 1.5 times for web serving, 1.6 times for Java workloads, 1.5 times for AI agent tool execution, 1.9 times for databases, and 4.15 times for EDA workloads.",
+    "Cobalt 200 uses 132 Arm Neoverse V3 cores and offers a consistent-3.2-GHz Deterministic Mode or an Opportunistic Mode that can boost cores to 3.6 GHz.",
+    "Cobalt 200 spans five VM series covering general-purpose, memory-optimized, high-memory, and storage-optimized workloads. The new Mpsv4 provides 16 GiB per vCPU, while Lpsv5 offers up to 23 TB of local NVMe storage per VM."
+  ],
+  "significanceEn": "Customers such as Amadeus, Databricks, InMobi, OpenAI, and Snowflake, along with teams running agentic AI, databases, development, media, and gaming workloads, may benefit from the stated speed, latency, and efficiency improvements. Microsoft presents moving workloads from Cobalt 100 as an option where additional performance or newer VM families are needed, but the article does not specify migration requirements or pricing."
+}
