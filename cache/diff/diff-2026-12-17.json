@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-17",
+  "compared_with": "2026-12-16",
+  "source_count": 7,
+  "new_count": 8,
+  "removed_count": 8,
+  "new_articles": [
+    {
+      "id": "2429d8255f25852f",
+      "source_id": "fabric-blog",
+      "source_name": "Microsoft Fabric Blog",
+      "title": "Power Query Corner: Understand how your Power Query query runs",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Understand-how-your-Power-Query-query-runs/ba-p/5446785",
+      "published_at": "2026-12-16T19:00:00.000Z",
+      "summary": "About this series\r\nThis is the second in a six-part Power Query Corner series exploring the new Power Query experience. Each post takes a closer look at a different part of the experience, including what’s changing, why it matters, and how you can put it to work.\r\nThe customer-feedback analysis in this series draws on publicly available reports in our community forum thread..\r\nTo understand a Power Query, query, first use Applied steps to explain what changes, then use folding indicators and the query plan in Power Query Online to investigate where the work runs. These tools answer different questions; none proves that a reporting rule is correct or that refresh is fast.\r\nIn this Power Query Corner issue, an analyst needs the five most recent orders whose TotalDue is greater than 1000. Start with the transformation sequence, check the source-side work, and inspect the plan only when you need more detail. You can stop after the step review if your question is about the result rather than execution.\r\nStart with Applied steps, then investigate where work runs\r\nApplied steps in the selected query's Query settings records the authored transformations. Select a step to preview its result, compare it with the previous step, and return to the final step to inspect the completed output. Selecting an earlier preview does not undo later steps.\r\nIn the new Power Query Editor preview in Power BI Desktop, icons next to step names in Applied steps help you recognize the type of transformation. These icons identify what a step does, not whether it folds.\r\nFor Orders, compare the stage before the TotalDue filter with the filtered result. Check whether excluded orders match the reporting rule. Give important steps meaningful names and descriptions that explain why the rule exists. Deleting or reordering steps changes query logic and can break downstream dependencies; it does not edit the underlying source records.\r\nFigure: Find Query settings and Applied steps in the new Power Query Editor in Power BI Desktop. This editor overview is not a screenshot of the Dataflow Gen2 diagnostic exercise.\r\nTo learn more, refer to Applied Steps documentation. For the new Desktop editor and Applied steps entry point, refer to Query Overview in Power BI Desktop.\r\nQuery folding means translating supported transformations into work evaluated by the data source. In Power Query Online, the indicator beside a step in Applied steps describes the query through that point, not just that one operation. Folding means the source evaluates work through that point; Not folding means some work remains outside the source. Earlier work can still fold.\r\nMight fold means the decision is made at runtime. Opaque means the plan is inconclusive, and Unknown means no plan is available, for example after an error or for a non-table result. These states are not automatic proof of slow performance. A later step can fold again if optimization removes work no longer required by the output.\r\nFigure: Power Query Online folding indicators in Microsoft Learn: The Product example folds through Navigation, while Capitalized each word adds local work. This illustrates indicator states, not the Orders exercise below.\r\nTo learn more, refert to the Query Folding Indicators in Power Query documentation. For the underlying evaluation and folding concepts, see Understanding Query Evaluation and Query Folding in Power Query.\r\nThe query plan is the next level of investigation in Power Query Online. Open the context menu for a table-valued step in Applied steps and select View Query plan. The optimized plan covers the query through that step, with its output at the far left. Remote nodes such as Sql.Database or Value.NativeQuery identify source-side work; remaining table operators run in the Power Query engine.\r\nThe plan is not a one-to-one replay of Applied steps: optimization can combine or reorder supported work. View details can show an approximation of the native source request, not necessarily the exact request sent. Streaming and Full scan labels describe processing behavior, not measured duration. The query plan is not a database execution plan or a runtime profiler.\r\nFigure: Power Query Online query plan in Microsoft Learn: Table.LastN remains outside the source request. This is the documentation sample, not a captured run of the Orders exercise below.\r\nTo learn more, refer to the Query plan documentation.\r\nTry it: Follow one Orders query from steps to query plan\r\nUse a disposable Fabric Dataflow Gen2 with workspace access and an authorized SQL connection to a nonproduction order table containing SalesOrderID, OrderDate, and TotalDue. An on-premises source may require a gateway. Applied steps is also available in Desktop, but folding indicators and the query plan are documented as Power Query Online-only; this exercise does not establish support in Desktop or Power BI web modeling.\r\nFor the Fabric workspace entry route and requirements, refer to the Create your first Microsoft Fabric dataflow. documentation.\r\nTo review Applied steps in Power BI Desktop, use the latest supported version with the new Power Query experience enabled in a saved copy of your report. Use Fabric Dataflow Gen2 for the folding indicators and query plan exercise below.\r\nFor the maintained Desktop preview limitations and workarounds, refer to the New Power Query experience known limitations and workarounds documentation.\r\n\r\nOpen the Orders query in your disposable Dataflow Gen2. Confirm that OrderDate is a date field and SalesOrderID is unique.\r\nFilter TotalDue to values greater than 1000. In Applied steps, compare the previews immediately before and after the filter.\r\nSort by OrderDate descending, then by SalesOrderID descending to break date ties, and keep the top five rows.\r\nCheck the folding indicators from the source through the final row limit. Note where the indicator changes, if it does; the result depends on the source and connector.\r\nFor an unclear or nonfolding table-valued step, open its context menu and select View Query plan. Use Fit to view, start at the output, and identify remote nodes and remaining engine operators. Where View details is available, check whether the source request includes the filter, both sort keys, and row limit.\r\nIf you identify an unnecessary operation, make only that change in a copy and inspect the final step and plan again. Keep required local work when the source cannot perform it. Do not remove a business rule merely to obtain a folding indicator.\r\nConfirm that the final output contains up to five qualifying orders, with the most recent dates first and tied dates ordered by SalesOrderID descending.\r\n\r\nFinish with two separate conclusions: whether the output meets the business requirement, and what the tools show about the source/engine division. If performance is the concern, measure refresh under comparable conditions separately; neither a folding icon nor a smaller plan proves a speedup.\r\nCompare familiar step review with an execution investigation\r\nThe familiar Desktop habit still comes first: select the query, identify the step, explain the transformation, and check the final result. In the new editor, panes and view controls help you inspect that context; they do not change the business meaning of a filter or sort.\r\nUse Applied steps when an order disappears or a value changes. Use Power Query Online folding indicators when you need to locate a change in source-side processing. Open the query plan when the indicator leaves an execution question unanswered. The three tools are successive lenses on one query, not three competing ways to judge correctness.\r\nUnlike trial-and-error tuning, this sequence ties an investigation to a specific operation and a stated output requirement. A query may legitimately combine source-side filtering with local processing. Preserve the required answer before deciding whether execution needs improvement.\r\nKeep the host and connector in troubleshooting notes. Desktop preview availability, Power Query Online diagnostics, and Power BI web-modeling support are not interchangeable. Microsoft Learn remains the maintained source for supported behavior and limitations.\r\nKeep the current preview guidance on hand: New Power Query experience known limitations and workarounds.\r\nState of the new UI\r\nCurrent status summary\r\nThe December 2026 update makes the new Power Query Editor preview in Power BI Desktop faster to open. You can select queries and interact with the editor while data previews are still loading. In one side-by-side test using a 30-query template on an 8-core machine with 16 GB of RAM, editor load time fell from 69.8 seconds to 31.8 seconds—a 54% reduction compared with the previous build.\r\nYou can also use the gear icon in Applied steps to reopen supported connector dialogs and change connection arguments without editing M or rebuilding the steps that follow.\r\nWhat we're hearing\r\nIn the November 9–30 Fabric Community replies we reviewed, feedback about the new Power Query experience fell into four areas:\r\n\r\nEditing steps and seeing what changes. One reader couldn’t edit the SQL in an existing query step. Another reported that editing Transform Sample File didn’t update the generated Transform File function. Sources: editing SQL; updating Transform File.\r\nPreview progress and editor responsiveness. One reader reported stalled previews and asked for an estimate of the time remaining. Another found the editor slow and had trouble telling which report each open editor window belonged to. Sources: preview progress; editor responsiveness.\r\nFinding performance tools. One reader liked the preview overall but couldn’t find the performance analysis tools and asked whether they would return. Source: performance tools.\r\nGet data: finding connectors and combining Excel sheets. One reader found connectors easier to discover and liked the more consistent experience across Power BI, Fabric, and Excel. Another expected a Combine & Transform option for a workbook with multiple sheets. The Excel connector doesn’t offer that option in either the legacy or preview experience. Sources: connector discovery; combining sheets.\r\n\r\nWhat you can expect\r\nWe’re continuing to improve the new Power Query Editor preview in Power BI Desktop. One area we’re working on is making it easier to troubleshoot a query: Go to Error is designed to take you directly from an error in the data preview to the step where it originated. We’re also working to restore familiar authoring workflows, including keyboard shortcuts for zooming and more connection settings for ODBC and Web API sources.\r\nShare your feedback\r\nDiscuss your experience and share feedback in the forum: Share your thoughts on the new Power Query experience in Power BI\r\nPropose feature ideas or vote on existing suggestions in the Fabric Ideas portal.\r\nContinue the Power Query Corner series\r\nThis post is part of our six-part Power Query Corner series on the new Power Query experience. Links will be added as each post is published. Explore the other posts in the series:\r\n\r\nFinding and connecting to data in the new experience (Preview)\r\nUnderstand how your Power Query query runs (Preview)\r\nUnderstanding query relationships with Diagram View (Preview)\r\nReview wide tables with Schema View (Preview)\r\nRead the whole recipe in Query Script View (Preview)\r\nCluster supplier labels and rank results (Preview)",
+      "fetched_at": "2026-12-17T03:07:27.710Z"
+    },
+    {
+      "id": "1c335049bb397613",
+      "source_id": "fabric-blog",
+      "source_name": "Microsoft Fabric Blog",
+      "title": "Amazon Redshift V2 Connector for Microsoft Data Factory",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Amazon-Redshift-V2-Connector-for-Microsoft-Data-Factory/ba-p/5365631",
+      "published_at": "2026-12-16T17:09:29.000Z",
+      "summary": "Microsoft is updating our Amazon Redshift connector to use the new Amazon Redshift ODBC 2.x driver.\r\nWhat’s new and why upgrade\r\nMicrosoft and Amazon Redshift have been collaborating to provide our shared customers with an industry-leading, improved security, connectivity experience. The new driver will ensure compatibility, stability, security, and support for your data connectivity. This improvement aligns with Microsoft’s continued commitment to enhancing and providing secure data connectivity solutions for customers, enabling the mitigation of data connectivity threats.\r\nTo support this initiative, existing connectors within Data Factory are transitioning to the Amazon Redshift ODBC 2.x driver for all Redshift connectors; the new connector was released in April 2026.\r\nThis improvement will benefit connectivity between Redshift and various Microsoft products, ranging from Fabric Copyjob, Fabric Copy pipeline, and Dataflows Gen2 to Semantic models, Power BI Desktop, Gateway, and more.\r\nKey capabilities in this new connector include (and are not limited to):\r\n\r\nMetadata visibility for external objects.\r\nSupport for Redshift Data Sharing reads.\r\nEnhanced support for new features launched in Amazon Redshift.\r\nAbility to audit connections between Microsoft products and Amazon Redshift.\r\n\r\nRollout details\r\nThe new connector will roll out automatically to regions in January 2027. To be best prepared, we recommend that customers who want to implement and test the connector sooner should enable the preview features.\r\nTo learn more, please refer to the Microsoft Redshift documentation.",
+      "fetched_at": "2026-12-17T03:07:27.710Z"
+    },
+    {
+      "id": "8b3ae0f2ad6b9568",
+      "source_id": "github-blog",
+      "source_name": "GitHub Blog",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "published_at": "2026-12-16T17:31:44.000Z",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day.\nThe post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+      "fetched_at": "2026-12-17T03:07:26.329Z"
+    },
+    {
+      "id": "b54e91109b0b06e7",
+      "source_id": "m365-blog",
+      "source_name": "Microsoft 365 Blog",
+      "title": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+      "published_at": "2026-11-17T18:05:00.000Z",
+      "summary": "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code.\nThe post Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work appeared first on Microsoft Copilot Blog.",
+      "fetched_at": "2026-12-17T03:07:26.725Z"
+    },
+    {
+      "id": "25e630f5df26061b",
+      "source_id": "m365-blog",
+      "source_name": "Microsoft 365 Blog",
+      "title": "What AI at work really costs",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/",
+      "published_at": "2026-11-16T16:00:00.000Z",
+      "summary": "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work.\nThe post What AI at work really costs appeared first on Microsoft Copilot Blog.",
+      "fetched_at": "2026-12-17T03:07:26.725Z"
+    },
+    {
+      "id": "989876ef8c0cb94c",
+      "source_id": "m365-blog",
+      "source_name": "Microsoft 365 Blog",
+      "title": "Bringing Claude models in Microsoft Copilot into the EU Data Boundary",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/",
+      "published_at": "2026-11-05T16:00:00.000Z",
+      "summary": "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot.\nThe post Bringing Claude models in Microsoft Copilot into the EU Data Boundary appeared first on Microsoft Copilot Blog.",
+      "fetched_at": "2026-12-17T03:07:26.725Z"
+    },
+    {
+      "id": "2c145a22b0ccecd7",
+      "source_id": "m365-blog",
+      "source_name": "Microsoft 365 Blog",
+      "title": "Microsoft Copilot for finance: Purpose-built for the way finance teams work",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/2026/10/29/microsoft-copilot-for-finance-purpose-built-for-the-way-finance-teams-work/",
+      "published_at": "2026-10-29T15:00:00.000Z",
+      "summary": "Discover Microsoft Copilot for finance, purpose-built skills for accounting, capital markets, and broader finance work.\nThe post Microsoft Copilot for finance: Purpose-built for the way finance teams work appeared first on Microsoft Copilot Blog.",
+      "fetched_at": "2026-12-17T03:07:26.725Z"
+    },
+    {
+      "id": "41433c06c9ce98e3",
+      "source_id": "m365-blog",
+      "source_name": "Microsoft 365 Blog",
+      "title": "Introducing Microsoft Copilot for legal",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-microsoft-copilot-for-legal/4564246",
+      "published_at": "2026-10-23T15:00:00.000Z",
+      "summary": "In legal work, the answer rarely sits neatly in one place. It may depend on precedent, organizational standards, or a regulatory consideration that changes the whole analysis.\nThe post Introducing Microsoft Copilot for legal appeared first on Microsoft Copilot Blog.",
+      "fetched_at": "2026-12-17T03:07:26.725Z"
+    }
+  ],
+  "by_source": {
+    "azure-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "commandline-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "fabric-blog": {
+      "new_count": 2,
+      "removed_count": 2,
+      "new_articles": [
+        {
+          "id": "2429d8255f25852f",
+          "source_id": "fabric-blog",
+          "source_name": "Microsoft Fabric Blog",
+          "title": "Power Query Corner: Understand how your Power Query query runs",
+          "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Understand-how-your-Power-Query-query-runs/ba-p/5446785",
+          "published_at": "2026-12-16T19:00:00.000Z",
+          "summary": "About this series\r\nThis is the second in a six-part Power Query Corner series exploring the new Power Query experience. Each post takes a closer look at a different part of the experience, including what’s changing, why it matters, and how you can put it to work.\r\nThe customer-feedback analysis in this series draws on publicly available reports in our community forum thread..\r\nTo understand a Power Query, query, first use Applied steps to explain what changes, then use folding indicators and the query plan in Power Query Online to investigate where the work runs. These tools answer different questions; none proves that a reporting rule is correct or that refresh is fast.\r\nIn this Power Query Corner issue, an analyst needs the five most recent orders whose TotalDue is greater than 1000. Start with the transformation sequence, check the source-side work, and inspect the plan only when you need more detail. You can stop after the step review if your question is about the result rather than execution.\r\nStart with Applied steps, then investigate where work runs\r\nApplied steps in the selected query's Query settings records the authored transformations. Select a step to preview its result, compare it with the previous step, and return to the final step to inspect the completed output. Selecting an earlier preview does not undo later steps.\r\nIn the new Power Query Editor preview in Power BI Desktop, icons next to step names in Applied steps help you recognize the type of transformation. These icons identify what a step does, not whether it folds.\r\nFor Orders, compare the stage before the TotalDue filter with the filtered result. Check whether excluded orders match the reporting rule. Give important steps meaningful names and descriptions that explain why the rule exists. Deleting or reordering steps changes query logic and can break downstream dependencies; it does not edit the underlying source records.\r\nFigure: Find Query settings and Applied steps in the new Power Query Editor in Power BI Desktop. This editor overview is not a screenshot of the Dataflow Gen2 diagnostic exercise.\r\nTo learn more, refer to Applied Steps documentation. For the new Desktop editor and Applied steps entry point, refer to Query Overview in Power BI Desktop.\r\nQuery folding means translating supported transformations into work evaluated by the data source. In Power Query Online, the indicator beside a step in Applied steps describes the query through that point, not just that one operation. Folding means the source evaluates work through that point; Not folding means some work remains outside the source. Earlier work can still fold.\r\nMight fold means the decision is made at runtime. Opaque means the plan is inconclusive, and Unknown means no plan is available, for example after an error or for a non-table result. These states are not automatic proof of slow performance. A later step can fold again if optimization removes work no longer required by the output.\r\nFigure: Power Query Online folding indicators in Microsoft Learn: The Product example folds through Navigation, while Capitalized each word adds local work. This illustrates indicator states, not the Orders exercise below.\r\nTo learn more, refert to the Query Folding Indicators in Power Query documentation. For the underlying evaluation and folding concepts, see Understanding Query Evaluation and Query Folding in Power Query.\r\nThe query plan is the next level of investigation in Power Query Online. Open the context menu for a table-valued step in Applied steps and select View Query plan. The optimized plan covers the query through that step, with its output at the far left. Remote nodes such as Sql.Database or Value.NativeQuery identify source-side work; remaining table operators run in the Power Query engine.\r\nThe plan is not a one-to-one replay of Applied steps: optimization can combine or reorder supported work. View details can show an approximation of the native source request, not necessarily the exact request sent. Streaming and Full scan labels describe processing behavior, not measured duration. The query plan is not a database execution plan or a runtime profiler.\r\nFigure: Power Query Online query plan in Microsoft Learn: Table.LastN remains outside the source request. This is the documentation sample, not a captured run of the Orders exercise below.\r\nTo learn more, refer to the Query plan documentation.\r\nTry it: Follow one Orders query from steps to query plan\r\nUse a disposable Fabric Dataflow Gen2 with workspace access and an authorized SQL connection to a nonproduction order table containing SalesOrderID, OrderDate, and TotalDue. An on-premises source may require a gateway. Applied steps is also available in Desktop, but folding indicators and the query plan are documented as Power Query Online-only; this exercise does not establish support in Desktop or Power BI web modeling.\r\nFor the Fabric workspace entry route and requirements, refer to the Create your first Microsoft Fabric dataflow. documentation.\r\nTo review Applied steps in Power BI Desktop, use the latest supported version with the new Power Query experience enabled in a saved copy of your report. Use Fabric Dataflow Gen2 for the folding indicators and query plan exercise below.\r\nFor the maintained Desktop preview limitations and workarounds, refer to the New Power Query experience known limitations and workarounds documentation.\r\n\r\nOpen the Orders query in your disposable Dataflow Gen2. Confirm that OrderDate is a date field and SalesOrderID is unique.\r\nFilter TotalDue to values greater than 1000. In Applied steps, compare the previews immediately before and after the filter.\r\nSort by OrderDate descending, then by SalesOrderID descending to break date ties, and keep the top five rows.\r\nCheck the folding indicators from the source through the final row limit. Note where the indicator changes, if it does; the result depends on the source and connector.\r\nFor an unclear or nonfolding table-valued step, open its context menu and select View Query plan. Use Fit to view, start at the output, and identify remote nodes and remaining engine operators. Where View details is available, check whether the source request includes the filter, both sort keys, and row limit.\r\nIf you identify an unnecessary operation, make only that change in a copy and inspect the final step and plan again. Keep required local work when the source cannot perform it. Do not remove a business rule merely to obtain a folding indicator.\r\nConfirm that the final output contains up to five qualifying orders, with the most recent dates first and tied dates ordered by SalesOrderID descending.\r\n\r\nFinish with two separate conclusions: whether the output meets the business requirement, and what the tools show about the source/engine division. If performance is the concern, measure refresh under comparable conditions separately; neither a folding icon nor a smaller plan proves a speedup.\r\nCompare familiar step review with an execution investigation\r\nThe familiar Desktop habit still comes first: select the query, identify the step, explain the transformation, and check the final result. In the new editor, panes and view controls help you inspect that context; they do not change the business meaning of a filter or sort.\r\nUse Applied steps when an order disappears or a value changes. Use Power Query Online folding indicators when you need to locate a change in source-side processing. Open the query plan when the indicator leaves an execution question unanswered. The three tools are successive lenses on one query, not three competing ways to judge correctness.\r\nUnlike trial-and-error tuning, this sequence ties an investigation to a specific operation and a stated output requirement. A query may legitimately combine source-side filtering with local processing. Preserve the required answer before deciding whether execution needs improvement.\r\nKeep the host and connector in troubleshooting notes. Desktop preview availability, Power Query Online diagnostics, and Power BI web-modeling support are not interchangeable. Microsoft Learn remains the maintained source for supported behavior and limitations.\r\nKeep the current preview guidance on hand: New Power Query experience known limitations and workarounds.\r\nState of the new UI\r\nCurrent status summary\r\nThe December 2026 update makes the new Power Query Editor preview in Power BI Desktop faster to open. You can select queries and interact with the editor while data previews are still loading. In one side-by-side test using a 30-query template on an 8-core machine with 16 GB of RAM, editor load time fell from 69.8 seconds to 31.8 seconds—a 54% reduction compared with the previous build.\r\nYou can also use the gear icon in Applied steps to reopen supported connector dialogs and change connection arguments without editing M or rebuilding the steps that follow.\r\nWhat we're hearing\r\nIn the November 9–30 Fabric Community replies we reviewed, feedback about the new Power Query experience fell into four areas:\r\n\r\nEditing steps and seeing what changes. One reader couldn’t edit the SQL in an existing query step. Another reported that editing Transform Sample File didn’t update the generated Transform File function. Sources: editing SQL; updating Transform File.\r\nPreview progress and editor responsiveness. One reader reported stalled previews and asked for an estimate of the time remaining. Another found the editor slow and had trouble telling which report each open editor window belonged to. Sources: preview progress; editor responsiveness.\r\nFinding performance tools. One reader liked the preview overall but couldn’t find the performance analysis tools and asked whether they would return. Source: performance tools.\r\nGet data: finding connectors and combining Excel sheets. One reader found connectors easier to discover and liked the more consistent experience across Power BI, Fabric, and Excel. Another expected a Combine & Transform option for a workbook with multiple sheets. The Excel connector doesn’t offer that option in either the legacy or preview experience. Sources: connector discovery; combining sheets.\r\n\r\nWhat you can expect\r\nWe’re continuing to improve the new Power Query Editor preview in Power BI Desktop. One area we’re working on is making it easier to troubleshoot a query: Go to Error is designed to take you directly from an error in the data preview to the step where it originated. We’re also working to restore familiar authoring workflows, including keyboard shortcuts for zooming and more connection settings for ODBC and Web API sources.\r\nShare your feedback\r\nDiscuss your experience and share feedback in the forum: Share your thoughts on the new Power Query experience in Power BI\r\nPropose feature ideas or vote on existing suggestions in the Fabric Ideas portal.\r\nContinue the Power Query Corner series\r\nThis post is part of our six-part Power Query Corner series on the new Power Query experience. Links will be added as each post is published. Explore the other posts in the series:\r\n\r\nFinding and connecting to data in the new experience (Preview)\r\nUnderstand how your Power Query query runs (Preview)\r\nUnderstanding query relationships with Diagram View (Preview)\r\nReview wide tables with Schema View (Preview)\r\nRead the whole recipe in Query Script View (Preview)\r\nCluster supplier labels and rank results (Preview)",
+          "fetched_at": "2026-12-17T03:07:27.710Z"
+        },
+        {
+          "id": "1c335049bb397613",
+          "source_id": "fabric-blog",
+          "source_name": "Microsoft Fabric Blog",
+          "title": "Amazon Redshift V2 Connector for Microsoft Data Factory",
+          "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Amazon-Redshift-V2-Connector-for-Microsoft-Data-Factory/ba-p/5365631",
+          "published_at": "2026-12-16T17:09:29.000Z",
+          "summary": "Microsoft is updating our Amazon Redshift connector to use the new Amazon Redshift ODBC 2.x driver.\r\nWhat’s new and why upgrade\r\nMicrosoft and Amazon Redshift have been collaborating to provide our shared customers with an industry-leading, improved security, connectivity experience. The new driver will ensure compatibility, stability, security, and support for your data connectivity. This improvement aligns with Microsoft’s continued commitment to enhancing and providing secure data connectivity solutions for customers, enabling the mitigation of data connectivity threats.\r\nTo support this initiative, existing connectors within Data Factory are transitioning to the Amazon Redshift ODBC 2.x driver for all Redshift connectors; the new connector was released in April 2026.\r\nThis improvement will benefit connectivity between Redshift and various Microsoft products, ranging from Fabric Copyjob, Fabric Copy pipeline, and Dataflows Gen2 to Semantic models, Power BI Desktop, Gateway, and more.\r\nKey capabilities in this new connector include (and are not limited to):\r\n\r\nMetadata visibility for external objects.\r\nSupport for Redshift Data Sharing reads.\r\nEnhanced support for new features launched in Amazon Redshift.\r\nAbility to audit connections between Microsoft products and Amazon Redshift.\r\n\r\nRollout details\r\nThe new connector will roll out automatically to regions in January 2027. To be best prepared, we recommend that customers who want to implement and test the connector sooner should enable the preview features.\r\nTo learn more, please refer to the Microsoft Redshift documentation.",
+          "fetched_at": "2026-12-17T03:07:27.710Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "885c7f3d9559b2be",
+          "source_id": "fabric-blog",
+          "source_name": "Microsoft Fabric Blog",
+          "title": "Modern Power BI architecture choices for reporting on Azure Databricks: A performance benchmark for Power BI storage modes",
+          "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Modern-Power-BI-architecture-choices-for-reporting-on-Azure/ba-p/5364286",
+          "published_at": "2026-09-03T11:30:43.000Z",
+          "summary": "Many enterprise Power BI semantic models use Azure Databricks as a data source. When building these models, developers and architects face an early and consequential decision: which storage mode to use. Cost, security, and ease of development and tuning all factor in — but report performance is probably the most important of them, because reports that are slow to load are one of the most common causes of end-user dissatisfaction.\r\nIn practice, that decision is often made on intuition rather than evidence. To help change that, we've published a new white paper, Modern Power BI Architecture Choices for Reporting on Azure Databricks, benchmarking four ways of serving the same Delta tables to a Power BI report:\r\n\r\n\r\nDirect Lake on OneLake — over Delta tables in a Fabric lakehouse or warehouse\r\n\r\n\r\nDirect Lake on mirrored Unity Catalog tables — shortcuts, no copy\r\n\r\n\r\nDirectQuery — on a Databricks SQL warehouse\r\n\r\n\r\nComposite Model on Databricks — DirectQuery combined with Import-mode aggregations\r\n\r\n\r\n\r\nFigure: The four Power BI storage modes benchmarked to evaluate their impact on report performance and scalability.\r\n\r\nWhat the results suggest: there's no universal winner — but there are clear patterns.\r\nDirect Lake on OneLake performed well across the widest range of situations in this benchmark. It's highly competitive at smaller and mid-size volumes, and for the typical Power BI workload — where reports are used repeatedly throughout the day — it delivers interactive performance without extra modeling effort.\r\nAt the top end of the volume curve, the picture shifts. With billions of rows, a Composite Model with aggregations was the fastest and most consistent pattern, staying sub-100ms on queries the aggregation tables can resolve. The caveat is equally clear: that advantage doesn't extend to queries that fall through to the underlying DirectQuery source, so the payoff depends on how well your aggregations match real user behavior.\r\nThese are just the headline findings — the detailed results vary considerably by data volume, cache state, filter scenario, and query type. We'd encourage you to read the white paper for the full picture before deciding on a pattern.\r\nOne thing worth noting up front: this is a point-in-time comparison as of June/July 2026, and both platforms are moving quickly. It also measures the end-user query experience within Power BI, rather than raw database execution speed. Treat it as a guide for running your own testing, on your own data.\r\nExplore the white paper for a full walkthrough of through each pattern in detail — the test setup, what was measured, and how results break down by data volume, cache state, and query type.\r\nVisit the Power BI download center to access the paper and other related resources.",
+          "fetched_at": "2026-12-16T10:08:06.351Z"
+        },
+        {
+          "id": "cc785740bd496e8d",
+          "source_id": "fabric-blog",
+          "source_name": "Microsoft Fabric Blog",
+          "title": "Power BI sample reports, refreshed with modern visual defaults",
+          "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-sample-reports-refreshed-with-modern-visual-defaults/ba-p/5363807",
+          "published_at": "2026-09-02T16:00:00.000Z",
+          "summary": "Microsoft has refreshed its Power BI sample reports with modern visual defaults, stronger semantic models, mobile-optimized layouts, and newer authoring features to help creators build clearer, more effective reports.",
+          "fetched_at": "2026-12-16T10:08:06.351Z"
+        }
+      ]
+    },
+    "github-blog": {
+      "new_count": 1,
+      "removed_count": 1,
+      "new_articles": [
+        {
+          "id": "8b3ae0f2ad6b9568",
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+          "published_at": "2026-12-16T17:31:44.000Z",
+          "summary": "This step-by-step guide will help you make and improve the skills you use every day.\nThe post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+          "fetched_at": "2026-12-17T03:07:26.329Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "bf01440d21fc771b",
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+          "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+          "published_at": "2026-11-30T16:00:00.000Z",
+          "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.\nThe post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog.",
+          "fetched_at": "2026-12-16T10:08:05.069Z"
+        }
+      ]
+    },
+    "m365-blog": {
+      "new_count": 5,
+      "removed_count": 5,
+      "new_articles": [
+        {
+          "id": "b54e91109b0b06e7",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+          "published_at": "2026-11-17T18:05:00.000Z",
+          "summary": "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code.\nThe post Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-17T03:07:26.725Z"
+        },
+        {
+          "id": "25e630f5df26061b",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "What AI at work really costs",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/",
+          "published_at": "2026-11-16T16:00:00.000Z",
+          "summary": "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work.\nThe post What AI at work really costs appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-17T03:07:26.725Z"
+        },
+        {
+          "id": "989876ef8c0cb94c",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "Bringing Claude models in Microsoft Copilot into the EU Data Boundary",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/",
+          "published_at": "2026-11-05T16:00:00.000Z",
+          "summary": "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot.\nThe post Bringing Claude models in Microsoft Copilot into the EU Data Boundary appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-17T03:07:26.725Z"
+        },
+        {
+          "id": "2c145a22b0ccecd7",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "Microsoft Copilot for finance: Purpose-built for the way finance teams work",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/10/29/microsoft-copilot-for-finance-purpose-built-for-the-way-finance-teams-work/",
+          "published_at": "2026-10-29T15:00:00.000Z",
+          "summary": "Discover Microsoft Copilot for finance, purpose-built skills for accounting, capital markets, and broader finance work.\nThe post Microsoft Copilot for finance: Purpose-built for the way finance teams work appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-17T03:07:26.725Z"
+        },
+        {
+          "id": "41433c06c9ce98e3",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "Introducing Microsoft Copilot for legal",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-microsoft-copilot-for-legal/4564246",
+          "published_at": "2026-10-23T15:00:00.000Z",
+          "summary": "In legal work, the answer rarely sits neatly in one place. It may depend on precedent, organizational standards, or a regulatory consideration that changes the whole analysis.\nThe post Introducing Microsoft Copilot for legal appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-17T03:07:26.725Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "38743e726510bef0",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "ESPC 2026 is coming to Amsterdam: Bringing Microsoft and the community together",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/09/10/espc-2026-is-coming-to-amsterdam-bringing-microsoft-and-the-community-together/",
+          "published_at": "2026-09-10T16:00:00.000Z",
+          "summary": "Join Microsoft at ESPC 2026 in Amsterdam to explore the latest innovations in Microsoft 365, Copilot, agents, and AI.\nThe post ESPC 2026 is coming to Amsterdam: Bringing Microsoft and the community together appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-16T10:08:05.325Z"
+        },
+        {
+          "id": "adf7f96060f51b6b",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "Build apps in Copilot Cowork and Copilot Studio",
+          "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/build-apps-in-copilot-cowork-and-copilot-studio/",
+          "published_at": "2026-09-10T15:00:00.000Z",
+          "summary": "Create full-stack business apps through conversation, grounded in your data with app building in Copilot Cowork and Copilot Studio.\nThe post Build apps in Copilot Cowork and Copilot Studio appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-16T10:08:05.325Z"
+        },
+        {
+          "id": "bdd72dc151c82c8e",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "PPCC 2026: Bringing AI and your business processes together",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/09/03/ppcc-2026-bringing-ai-and-your-business-processes-together/",
+          "published_at": "2026-09-03T15:00:00.000Z",
+          "summary": "Every enterprise runs on business processes, but it's the people that provide judgment, manage exceptions, and often connect systems that were never designed to work together.\nThe post PPCC 2026: Bringing AI and your business processes together appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-16T10:08:05.325Z"
+        },
+        {
+          "id": "098e62ed9eaf8e76",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "The next measure of AI momentum is work transformed",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/07/30/the-next-measure-of-ai-momentum-is-work-transformed/",
+          "published_at": "2026-07-30T13:00:00.000Z",
+          "summary": "In yesterday’s earnings call, we shared that Microsoft 365 Copilot has surpassed 30 million paid seats, with net seat adds more than doubling quarter over quarter.\nThe post The next measure of AI momentum is work transformed appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-16T10:08:05.325Z"
+        },
+        {
+          "id": "ddcc2b8f74866cbf",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "Copilot in Excel: Built for the era of Frontier Finance",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance/",
+          "published_at": "2026-06-25T13:00:00.000Z",
+          "summary": "Plenty of AI tools claim to be built for finance; Microsoft 365 Copilot in Excel is proving it in practice.\nThe post Copilot in Excel: Built for the era of Frontier Finance appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-16T10:08:05.325Z"
+        }
+      ]
+    },
+    "microsoft-ai-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "vscode-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    }
+  },
+  "diff_result": true
+}

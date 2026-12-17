@@ -1,0 +1,20 @@
+{
+  "summary": "Power BI Desktopの新しいPower Query Editorプレビューは、2026年12月更新で起動が速くなり、プレビューの読み込み中にもクエリ選択や編集操作ができるようになった。記事はApplied stepsで変換と最終結果を確かめ、Power Query Onlineの折りたたみ指標やクエリプランで処理がデータソース側かエンジン側かを調べる方法を説明する。各診断は業務上の正しさや実行速度を単独では証明せず、速度は同等条件で別途測るとしている。",
+  "keyPoints": [
+    "Applied stepsでは各変換を選んで前後のプレビューを比較し、最終結果を確認できる。ステップの削除や並べ替えはクエリのロジックや後続処理に影響し、Desktopプレビューのアイコンは変換の種類を示すもので、折りたたみの有無を示すものではない。",
+    "折りたたみ指標は、そのステップまでのクエリがデータソース側で処理されるかを示す。Might foldは実行時に決まり、OpaqueやUnknownも遅さの証明ではないため、指標だけで性能を判断できない。",
+    "クエリプランはPower Query Onlineでテーブル値のステップから開け、リモートノードとPower Queryエンジン側の演算子を確認できる。表示されるソース要求は近似の場合があり、データベース実行プランや実行時間のプロファイラーではない。",
+    "2026年12月のDesktopプレビュー更新では、30クエリのテンプレートを使った8コア・16 GBメモリの比較テストで、エディターの読み込み時間が69.8秒から31.8秒に短縮したと報告された。また、Applied stepsの歯車アイコンから、対応するコネクターのダイアログを再度開いて接続引数を変更できる。",
+    "コミュニティの返信ではステップ編集、プレビューの進捗、エディターの応答性、性能分析ツールの場所などが課題として挙がった。Microsoftはエラー元のステップへ移動するGo to Errorや、キーボードショートカットなどを改善中としており、提供済みとは述べていない。"
+  ],
+  "significance": "クエリ作成者や分析担当者は、結果の値が要件に合うかという確認と、処理がどこで実行されるかという調査を分けて進められる。DesktopとPower Query Onlineでは利用できる診断機能が異なるため、ホストやコネクターを踏まえて調べることが、指標の誤解や未確認の対応範囲の思い込みを避けるうえで重要になる。",
+  "summaryEn": "The December 2026 update made the new Power Query Editor preview in Power BI Desktop faster to open and lets users select queries and interact with the editor while previews load. The article explains how to review transformations and final results with Applied steps, then use folding indicators and query plans in Power Query Online to investigate whether work runs at the source or in the engine. These diagnostics alone do not prove business correctness or speed; refresh performance should be measured separately under comparable conditions.",
+  "keyPointsEn": [
+    "Applied steps lets users preview each transformation, compare it with the previous step, and check the final result. Deleting or reordering steps can change query logic and affect downstream dependencies; icons in the Desktop preview identify transformation types, not folding status.",
+    "Folding indicators describe whether the query through a given step is processed by the data source. Might fold is determined at runtime, while Opaque and Unknown are not proof of slow performance.",
+    "In Power Query Online, a query plan can be opened from a table-valued step to inspect remote nodes and operators that remain in the Power Query engine. The displayed source request may be approximate, and the plan is not a database execution plan or runtime profiler.",
+    "The December 2026 Desktop preview update reported that, in a side-by-side test with a 30-query template on an 8-core machine with 16 GB of RAM, editor load time dropped from 69.8 to 31.8 seconds. The Applied steps gear icon can also reopen supported connector dialogs to change connection arguments.",
+    "Community replies raised issues including step editing, preview progress, editor responsiveness, and finding performance analysis tools. Microsoft said it is working on Go to Error and authoring improvements such as zoom shortcuts; these were described as in progress, not as already available."
+  ],
+  "significanceEn": "Query authors and analysts can separate checking whether results meet requirements from investigating where processing occurs. Because the available diagnostics differ between Desktop and Power Query Online, accounting for the host and connector helps avoid misreading indicators or assuming unsupported capabilities."
+}

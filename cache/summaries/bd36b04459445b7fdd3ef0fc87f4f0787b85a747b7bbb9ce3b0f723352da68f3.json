@@ -1,0 +1,18 @@
+{
+  "summary": "Microsoftは、Amazon Redshiftコネクターを新しいAmazon Redshift ODBC 2.xドライバーへ移行しています。このコネクターは2026年4月にリリースされ、2027年1月から各リージョンへ自動展開される予定です。Metadata visibilityやRedshift Data Sharingの読み取りなどの機能を備えます。",
+  "keyPoints": [
+    "既存のData Factory向けRedshiftコネクターは、ODBC 2.xドライバーへ移行しています。",
+    "外部オブジェクトのメタデータ表示、Redshift Data Sharingからの読み取り、新機能への拡張サポート、接続監査を提供します。",
+    "新コネクターは2026年4月にリリースされ、2027年1月からリージョンへの自動展開が予定されています。",
+    "早期に導入・テストする顧客はプレビュー機能を有効にすることで準備できると案内されています。"
+  ],
+  "significance": "MicrosoftとAmazon Redshiftを利用する共有顧客に、互換性、安定性、セキュリティ、サポート面の改善を目的とした接続基盤を提供します。対象はFabric Copyjob、Fabric Copy pipeline、Dataflows Gen2、Semantic models、Power BI Desktop、Gatewayなど複数の製品で、より安全なデータ接続を利用する利用者や管理者に影響します。",
+  "summaryEn": "Microsoft is migrating its Amazon Redshift connector to the new Amazon Redshift ODBC 2.x driver. The connector was released in April 2026 and is scheduled for automatic regional rollout in January 2027. It includes features such as metadata visibility and Redshift Data Sharing reads.",
+  "keyPointsEn": [
+    "Existing Redshift connectors within Data Factory are transitioning to the ODBC 2.x driver.",
+    "It provides metadata visibility for external objects, Redshift Data Sharing reads, enhanced support for newly launched Redshift features, and connection auditing.",
+    "The new connector was released in April 2026 and is scheduled for automatic regional rollout in January 2027.",
+    "Customers who want to implement and test the connector sooner are advised to enable the preview features."
+  ],
+  "significanceEn": "It aims to provide Microsoft and Amazon Redshift customers with improved compatibility, stability, security, and support. The affected products include Fabric Copyjob, Fabric Copy pipeline, Dataflows Gen2, Semantic models, Power BI Desktop, and Gateway, so users and administrators connecting those products to Redshift may benefit."
+}

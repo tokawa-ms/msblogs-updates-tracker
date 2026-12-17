@@ -1,0 +1,18 @@
+{
+  "summary": "GitHub Copilot Evalsを使い、日常的に使うCopilotのスキルを評価し、改善する手順を解説している。実務のタスクと成功基準から評価ケースと判定基準を作り、実行結果をもとにスキルを修正する。さらに、複数モデルでの成績や所要時間、トークン数、AIクレジット費用を同じ条件で比較する方法も示す。",
+  "keyPoints": [
+    "繰り返し行う実務タスクを選び、実際の入力例や修正が必要だった例を使って、成功条件を具体的に定める。",
+    "新しいスキルを評価する場合は、名前と短い説明だけの空のスキルを用意してから、入力例とリクエストからなるstimuliと、合否を決めるgradersを作る。テストケースや判定基準が実際の作業と成功条件に合っているか、実行前に確認する。",
+    "評価結果では判定の合否だけでなく各テストへの回答も読み、失敗がスキルか評価内容のどちらに起因するかを確認する。焦点を絞って修正し、合格後も追加実行して一貫性を確かめる。",
+    "モデル比較では、テストケース、スキル、判定基準、その他の設定をそろえ、合格した判定項目、スキルの読み込み、各ケースの時間、トークン数、費用を確認する。1回ずつの実行では判断せず、各モデルで追加実行する。"
+  ],
+  "significance": "繰り返し使うスキルを実務の入力と明確な基準で検証したい開発者に役立つ。合格判定だけでは見落とす回答の弱さや、実行ごとのばらつきにも目を向けられ、モデルごとの性能・時間・費用を比較する際の材料になる。なお、評価やAIモデルによる採点にはCopilot AIクレジットを使う。",
+  "summaryEn": "The article explains how to use GitHub Copilot Evals to assess and improve everyday Copilot skills. It shows how to turn real tasks and success criteria into test cases and graders, then refine a skill based on results. It also describes comparing models under the same conditions by performance, time, token use, and AI credit cost.",
+  "keyPointsEn": [
+    "Choose a recurring work task and define concrete success criteria using real inputs, including an example that needed correction.",
+    "For a new skill, start with an empty skill containing only a name and short description, then create stimuli from sample inputs and requests and graders that determine whether results meet criteria. Review that the cases and graders match real work before running the eval.",
+    "Review each test answer as well as grader outcomes, determine whether failures stem from the skill or the eval, make focused changes, and run additional evaluations to check consistency after passing.",
+    "When comparing models, keep test cases, skills, graders, and other settings the same, and compare passed graders, skill loading, per-case time, token use, and cost. Run each model more than once rather than deciding from a single run."
+  ],
+  "significanceEn": "This is useful for developers who want to validate recurring skills against real inputs and explicit criteria. It encourages them to look beyond pass/fail results for weak answers and variation across runs, and provides a basis for comparing models by performance, time, and cost. Evals and AI-model graders use Copilot AI credits."
+}
