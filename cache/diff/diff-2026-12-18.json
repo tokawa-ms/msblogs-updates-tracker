@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-18",
+  "compared_with": "2026-12-17",
+  "source_count": 7,
+  "new_count": 3,
+  "removed_count": 3,
+  "new_articles": [
+    {
+      "id": "b20973f4d2235c55",
+      "source_id": "azure-blog",
+      "source_name": "Azure Blog",
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "published_at": "2026-12-17T17:00:00.000Z",
+      "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design.\nThe post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
+      "fetched_at": "2026-12-18T02:00:12.869Z"
+    },
+    {
+      "id": "c42cf22a4ccb7f53",
+      "source_id": "azure-blog",
+      "source_name": "Azure Blog",
+      "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+      "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+      "published_at": "2026-12-16T21:00:00.000Z",
+      "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud.\nThe post Sovereignty you can verify: How Microsoft and Intel® build trust into every layer appeared first on Microsoft Azure Blog.",
+      "fetched_at": "2026-12-18T02:00:12.869Z"
+    },
+    {
+      "id": "ef9e4bc38abeaba4",
+      "source_id": "github-blog",
+      "source_name": "GitHub Blog",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "published_at": "2026-12-17T23:34:10.000Z",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.\nThe post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.",
+      "fetched_at": "2026-12-18T02:00:11.800Z"
+    }
+  ],
+  "by_source": {
+    "azure-blog": {
+      "new_count": 2,
+      "removed_count": 2,
+      "new_articles": [
+        {
+          "id": "b20973f4d2235c55",
+          "source_id": "azure-blog",
+          "source_name": "Azure Blog",
+          "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+          "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+          "published_at": "2026-12-17T17:00:00.000Z",
+          "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design.\nThe post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
+          "fetched_at": "2026-12-18T02:00:12.869Z"
+        },
+        {
+          "id": "c42cf22a4ccb7f53",
+          "source_id": "azure-blog",
+          "source_name": "Azure Blog",
+          "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+          "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+          "published_at": "2026-12-16T21:00:00.000Z",
+          "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud.\nThe post Sovereignty you can verify: How Microsoft and Intel® build trust into every layer appeared first on Microsoft Azure Blog.",
+          "fetched_at": "2026-12-18T02:00:12.869Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "0e87b7a4ca335ef8",
+          "source_id": "azure-blog",
+          "source_name": "Azure Blog",
+          "title": "Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent",
+          "url": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
+          "published_at": "2026-11-17T18:05:00.000Z",
+          "summary": "Today, we are announcing Microsoft IQ, the enterprise context management platform that helps organizations create their own IQ. What sets an organization apart is everything around the model: its own intelligence.\nThe post Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent appeared first on Microsoft Azure Blog.",
+          "fetched_at": "2026-12-17T03:07:26.603Z"
+        },
+        {
+          "id": "8844055d4f3ec016",
+          "source_id": "azure-blog",
+          "source_name": "Azure Blog",
+          "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
+          "published_at": "2026-11-06T19:08:44.000Z",
+          "summary": "Microsoft and fal partner to expand video generation in Microsoft Foundry, helping developers bring creative ideas into enterprise applications.\nThe post Building the next generation of multimodal AI experiences with fal in Microsoft Foundry appeared first on Microsoft Azure Blog.",
+          "fetched_at": "2026-12-17T03:07:26.603Z"
+        }
+      ]
+    },
+    "commandline-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "fabric-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "github-blog": {
+      "new_count": 1,
+      "removed_count": 1,
+      "new_articles": [
+        {
+          "id": "ef9e4bc38abeaba4",
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "published_at": "2026-12-17T23:34:10.000Z",
+          "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.\nThe post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.",
+          "fetched_at": "2026-12-18T02:00:11.800Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "b972b6e5c46914ab",
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "published_at": "2026-11-30T17:30:00.000Z",
+          "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+          "fetched_at": "2026-12-17T03:07:26.329Z"
+        }
+      ]
+    },
+    "m365-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "microsoft-ai-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "vscode-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    }
+  },
+  "diff_result": true
+}
