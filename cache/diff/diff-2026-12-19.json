@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-19",
+  "compared_with": "2026-12-18",
+  "source_count": 7,
+  "new_count": 8,
+  "removed_count": 8,
+  "new_articles": [
+    {
+      "id": "0e87b7a4ca335ef8",
+      "source_id": "azure-blog",
+      "source_name": "Azure Blog",
+      "title": "Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent",
+      "url": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
+      "published_at": "2026-11-17T18:05:00.000Z",
+      "summary": "Today, we are announcing Microsoft IQ, the enterprise context management platform that helps organizations create their own IQ. What sets an organization apart is everything around the model: its own intelligence.\nThe post Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent appeared first on Microsoft Azure Blog.",
+      "fetched_at": "2026-12-19T01:57:27.009Z"
+    },
+    {
+      "id": "8844055d4f3ec016",
+      "source_id": "azure-blog",
+      "source_name": "Azure Blog",
+      "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
+      "published_at": "2026-11-06T19:08:44.000Z",
+      "summary": "Microsoft and fal partner to expand video generation in Microsoft Foundry, helping developers bring creative ideas into enterprise applications.\nThe post Building the next generation of multimodal AI experiences with fal in Microsoft Foundry appeared first on Microsoft Azure Blog.",
+      "fetched_at": "2026-12-19T01:57:27.009Z"
+    },
+    {
+      "id": "335585030f1da7f4",
+      "source_id": "github-blog",
+      "source_name": "GitHub Blog",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "published_at": "2026-12-18T16:00:00.000Z",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries.\nThe post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
+      "fetched_at": "2026-12-19T01:57:25.776Z"
+    },
+    {
+      "id": "38743e726510bef0",
+      "source_id": "m365-blog",
+      "source_name": "Microsoft 365 Blog",
+      "title": "ESPC 2026 is coming to Amsterdam: Bringing Microsoft and the community together",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/2026/09/10/espc-2026-is-coming-to-amsterdam-bringing-microsoft-and-the-community-together/",
+      "published_at": "2026-09-10T16:00:00.000Z",
+      "summary": "Join Microsoft at ESPC 2026 in Amsterdam to explore the latest innovations in Microsoft 365, Copilot, agents, and AI.\nThe post ESPC 2026 is coming to Amsterdam: Bringing Microsoft and the community together appeared first on Microsoft Copilot Blog.",
+      "fetched_at": "2026-12-19T01:57:27.079Z"
+    },
+    {
+      "id": "adf7f96060f51b6b",
+      "source_id": "m365-blog",
+      "source_name": "Microsoft 365 Blog",
+      "title": "Build apps in Copilot Cowork and Copilot Studio",
+      "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/build-apps-in-copilot-cowork-and-copilot-studio/",
+      "published_at": "2026-09-10T15:00:00.000Z",
+      "summary": "Create full-stack business apps through conversation, grounded in your data with app building in Copilot Cowork and Copilot Studio.\nThe post Build apps in Copilot Cowork and Copilot Studio appeared first on Microsoft Copilot Blog.",
+      "fetched_at": "2026-12-19T01:57:27.079Z"
+    },
+    {
+      "id": "bdd72dc151c82c8e",
+      "source_id": "m365-blog",
+      "source_name": "Microsoft 365 Blog",
+      "title": "PPCC 2026: Bringing AI and your business processes together",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/2026/09/03/ppcc-2026-bringing-ai-and-your-business-processes-together/",
+      "published_at": "2026-09-03T15:00:00.000Z",
+      "summary": "Every enterprise runs on business processes, but it's the people that provide judgment, manage exceptions, and often connect systems that were never designed to work together.\nThe post PPCC 2026: Bringing AI and your business processes together appeared first on Microsoft Copilot Blog.",
+      "fetched_at": "2026-12-19T01:57:27.079Z"
+    },
+    {
+      "id": "098e62ed9eaf8e76",
+      "source_id": "m365-blog",
+      "source_name": "Microsoft 365 Blog",
+      "title": "The next measure of AI momentum is work transformed",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/2026/07/30/the-next-measure-of-ai-momentum-is-work-transformed/",
+      "published_at": "2026-07-30T13:00:00.000Z",
+      "summary": "In yesterday’s earnings call, we shared that Microsoft 365 Copilot has surpassed 30 million paid seats, with net seat adds more than doubling quarter over quarter.\nThe post The next measure of AI momentum is work transformed appeared first on Microsoft Copilot Blog.",
+      "fetched_at": "2026-12-19T01:57:27.079Z"
+    },
+    {
+      "id": "ddcc2b8f74866cbf",
+      "source_id": "m365-blog",
+      "source_name": "Microsoft 365 Blog",
+      "title": "Copilot in Excel: Built for the era of Frontier Finance",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance/",
+      "published_at": "2026-06-25T13:00:00.000Z",
+      "summary": "Plenty of AI tools claim to be built for finance; Microsoft 365 Copilot in Excel is proving it in practice.\nThe post Copilot in Excel: Built for the era of Frontier Finance appeared first on Microsoft Copilot Blog.",
+      "fetched_at": "2026-12-19T01:57:27.079Z"
+    }
+  ],
+  "by_source": {
+    "azure-blog": {
+      "new_count": 2,
+      "removed_count": 2,
+      "new_articles": [
+        {
+          "id": "0e87b7a4ca335ef8",
+          "source_id": "azure-blog",
+          "source_name": "Azure Blog",
+          "title": "Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent",
+          "url": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
+          "published_at": "2026-11-17T18:05:00.000Z",
+          "summary": "Today, we are announcing Microsoft IQ, the enterprise context management platform that helps organizations create their own IQ. What sets an organization apart is everything around the model: its own intelligence.\nThe post Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent appeared first on Microsoft Azure Blog.",
+          "fetched_at": "2026-12-19T01:57:27.009Z"
+        },
+        {
+          "id": "8844055d4f3ec016",
+          "source_id": "azure-blog",
+          "source_name": "Azure Blog",
+          "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
+          "published_at": "2026-11-06T19:08:44.000Z",
+          "summary": "Microsoft and fal partner to expand video generation in Microsoft Foundry, helping developers bring creative ideas into enterprise applications.\nThe post Building the next generation of multimodal AI experiences with fal in Microsoft Foundry appeared first on Microsoft Azure Blog.",
+          "fetched_at": "2026-12-19T01:57:27.009Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "b20973f4d2235c55",
+          "source_id": "azure-blog",
+          "source_name": "Azure Blog",
+          "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+          "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+          "published_at": "2026-12-17T17:00:00.000Z",
+          "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design.\nThe post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
+          "fetched_at": "2026-12-18T02:00:12.869Z"
+        },
+        {
+          "id": "c42cf22a4ccb7f53",
+          "source_id": "azure-blog",
+          "source_name": "Azure Blog",
+          "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+          "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+          "published_at": "2026-12-16T21:00:00.000Z",
+          "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud.\nThe post Sovereignty you can verify: How Microsoft and Intel® build trust into every layer appeared first on Microsoft Azure Blog.",
+          "fetched_at": "2026-12-18T02:00:12.869Z"
+        }
+      ]
+    },
+    "commandline-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "fabric-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "github-blog": {
+      "new_count": 1,
+      "removed_count": 1,
+      "new_articles": [
+        {
+          "id": "335585030f1da7f4",
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+          "published_at": "2026-12-18T16:00:00.000Z",
+          "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries.\nThe post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
+          "fetched_at": "2026-12-19T01:57:25.776Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "a631707a165c2178",
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "title": "How do you build securely when AI is writing more of the code?",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+          "published_at": "2026-12-02T18:30:34.000Z",
+          "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.\nThe post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
+          "fetched_at": "2026-12-18T02:00:11.800Z"
+        }
+      ]
+    },
+    "m365-blog": {
+      "new_count": 5,
+      "removed_count": 5,
+      "new_articles": [
+        {
+          "id": "38743e726510bef0",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "ESPC 2026 is coming to Amsterdam: Bringing Microsoft and the community together",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/09/10/espc-2026-is-coming-to-amsterdam-bringing-microsoft-and-the-community-together/",
+          "published_at": "2026-09-10T16:00:00.000Z",
+          "summary": "Join Microsoft at ESPC 2026 in Amsterdam to explore the latest innovations in Microsoft 365, Copilot, agents, and AI.\nThe post ESPC 2026 is coming to Amsterdam: Bringing Microsoft and the community together appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-19T01:57:27.079Z"
+        },
+        {
+          "id": "adf7f96060f51b6b",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "Build apps in Copilot Cowork and Copilot Studio",
+          "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/build-apps-in-copilot-cowork-and-copilot-studio/",
+          "published_at": "2026-09-10T15:00:00.000Z",
+          "summary": "Create full-stack business apps through conversation, grounded in your data with app building in Copilot Cowork and Copilot Studio.\nThe post Build apps in Copilot Cowork and Copilot Studio appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-19T01:57:27.079Z"
+        },
+        {
+          "id": "bdd72dc151c82c8e",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "PPCC 2026: Bringing AI and your business processes together",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/09/03/ppcc-2026-bringing-ai-and-your-business-processes-together/",
+          "published_at": "2026-09-03T15:00:00.000Z",
+          "summary": "Every enterprise runs on business processes, but it's the people that provide judgment, manage exceptions, and often connect systems that were never designed to work together.\nThe post PPCC 2026: Bringing AI and your business processes together appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-19T01:57:27.079Z"
+        },
+        {
+          "id": "098e62ed9eaf8e76",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "The next measure of AI momentum is work transformed",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/07/30/the-next-measure-of-ai-momentum-is-work-transformed/",
+          "published_at": "2026-07-30T13:00:00.000Z",
+          "summary": "In yesterday’s earnings call, we shared that Microsoft 365 Copilot has surpassed 30 million paid seats, with net seat adds more than doubling quarter over quarter.\nThe post The next measure of AI momentum is work transformed appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-19T01:57:27.079Z"
+        },
+        {
+          "id": "ddcc2b8f74866cbf",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "Copilot in Excel: Built for the era of Frontier Finance",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance/",
+          "published_at": "2026-06-25T13:00:00.000Z",
+          "summary": "Plenty of AI tools claim to be built for finance; Microsoft 365 Copilot in Excel is proving it in practice.\nThe post Copilot in Excel: Built for the era of Frontier Finance appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-19T01:57:27.079Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "b54e91109b0b06e7",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+          "published_at": "2026-11-17T18:05:00.000Z",
+          "summary": "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code.\nThe post Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-18T02:00:13.114Z"
+        },
+        {
+          "id": "25e630f5df26061b",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "What AI at work really costs",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/",
+          "published_at": "2026-11-16T16:00:00.000Z",
+          "summary": "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work.\nThe post What AI at work really costs appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-18T02:00:13.114Z"
+        },
+        {
+          "id": "989876ef8c0cb94c",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "Bringing Claude models in Microsoft Copilot into the EU Data Boundary",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/",
+          "published_at": "2026-11-05T16:00:00.000Z",
+          "summary": "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot.\nThe post Bringing Claude models in Microsoft Copilot into the EU Data Boundary appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-18T02:00:13.114Z"
+        },
+        {
+          "id": "2c145a22b0ccecd7",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "Microsoft Copilot for finance: Purpose-built for the way finance teams work",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/10/29/microsoft-copilot-for-finance-purpose-built-for-the-way-finance-teams-work/",
+          "published_at": "2026-10-29T15:00:00.000Z",
+          "summary": "Discover Microsoft Copilot for finance, purpose-built skills for accounting, capital markets, and broader finance work.\nThe post Microsoft Copilot for finance: Purpose-built for the way finance teams work appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-18T02:00:13.114Z"
+        },
+        {
+          "id": "41433c06c9ce98e3",
+          "source_id": "m365-blog",
+          "source_name": "Microsoft 365 Blog",
+          "title": "Introducing Microsoft Copilot for legal",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-microsoft-copilot-for-legal/4564246",
+          "published_at": "2026-10-23T15:00:00.000Z",
+          "summary": "In legal work, the answer rarely sits neatly in one place. It may depend on precedent, organizational standards, or a regulatory consideration that changes the whole analysis.\nThe post Introducing Microsoft Copilot for legal appeared first on Microsoft Copilot Blog.",
+          "fetched_at": "2026-12-18T02:00:13.114Z"
+        }
+      ]
+    },
+    "microsoft-ai-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "vscode-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    }
+  },
+  "diff_result": true
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "GitHub Code ScanningでCodeQLの高度なセットアップを使い、標準クエリに加えて独自クエリや外部QL packを実行する設定方法を解説している。ワークフローの言語・ビルド方式、クエリスイート、設定ファイル、結果の除外から、クエリやモデルの作成・共有まで、リポジトリに合わせて分析を構成する手順を示す。",
+  "keyPoints": [
+    "GitHub提供のクエリスイートは、誤検知率を抑えたdefault、追加のセキュリティクエリを含むsecurity-extended、さらにコード品質の問題も検出するsecurity-and-qualityの3種類。",
+    "クエリスイートや外部packはActionsワークフローのinit設定で指定でき、別のcodeql-config.ymlにまとめて参照することもできる。この設定ファイルは複数リポジトリで使える。",
+    "ビルド方式は多くの場合noneでよいが、コンパイル言語ではautobuildまたは手動ビルドが必要な場合がある。手動ビルド時に無関係なフォルダーの結果を除くには、paths-ignoreではなくfilter-sarifを使う方法が示されている。",
+    "クエリpackはCodeQL CLIで初期化し、依存関係を追加・インストールして作成できる。1つのリポジトリだけで使うクエリはpackを公開せず、リポジトリ内に置いてワークフローから参照できる。"
+  ],
+  "significance": "独自のコードベースに固有のバグや脆弱性を検出したいリポジトリの保守者は、既定の分析にクエリを追加してCode Scanningを調整できる。ライブラリの保守者は、そのライブラリの安全でない使い方を検出するクエリやモデルを利用者向けに用意し、packとして共有する選択肢も得られる。",
+  "summaryEn": "The article explains how to use CodeQL’s advanced setup in GitHub Code Scanning to run custom queries or external QL packs alongside standard queries. It covers configuring workflow languages and build modes, query suites, configuration files, and result filtering, as well as creating and sharing queries and models to tailor analysis to a repository.",
+  "keyPointsEn": [
+    "GitHub provides three query suites: default, selected for the lowest false-positive rates; security-extended, with additional security queries that may have higher false-positive rates; and security-and-quality, which also includes queries for code quality issues.",
+    "Query suites and external packs can be specified in the Actions workflow’s init settings, or referenced through a separate codeql-config.yml file. That configuration file can be reused across multiple repositories.",
+    "Build mode none is sufficient in many cases, but compiled languages may require autobuild or a manual build. For manual builds, the article shows using filter-sarif rather than paths-ignore to exclude irrelevant folders from results.",
+    "A query pack can be initialized with the CodeQL CLI, then have dependencies added and installed. Queries used in only one repository do not need to be published as a pack; they can remain in the repository and be referenced by the workflow."
+  ],
+  "significanceEn": "Maintainers who want to detect bugs or vulnerabilities specific to their codebase can add queries to the default analysis and tailor Code Scanning. Library maintainers can also create queries or models that detect insecure use of their library for users to add to their own Code Scanning configuration, with the option of sharing them as a pack."
+}
