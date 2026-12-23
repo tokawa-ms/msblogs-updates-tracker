@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-23",
+  "compared_with": "2026-12-22",
+  "source_count": 7,
+  "new_count": 12,
+  "removed_count": 3,
+  "new_articles": [
+    {
+      "id": "aac28601f5be19b9",
+      "source_id": "azure-blog",
+      "source_name": "Azure Blog",
+      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+      "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+      "published_at": "2026-12-21T14:00:00.000Z",
+      "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers.\nThe post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog.",
+      "fetched_at": "2026-12-23T03:12:00.759Z"
+    },
+    {
+      "id": "0330822de13dd345",
+      "source_id": "commandline-blog",
+      "source_name": "Windows Command Line Blog",
+      "title": "PowerToys 0.103 is here: a big reliability push, a Command Palette tray menu, and Paste as JPG",
+      "url": "https://devblogs.microsoft.com/commandline/powertoys-0-103-is-here-a-big-reliability-push-a-command-palette-tray-menu-and-paste-as-jpg/",
+      "published_at": "2026-12-22T11:35:42.000Z",
+      "summary": "PowerToys 0.103 focuses on performance and reliability, with fewer crashes and hangs and a lighter startup, plus a Command Palette tray menu, a redesigned Performance Monitor, Paste as JPG, and a WinUI 3 Workspaces editor.\nThe post PowerToys 0.103 is here: a big reliability push, a Command Palette tray menu, and Paste as JPG appeared first on Windows Command Line.",
+      "fetched_at": "2026-12-23T03:12:02.076Z"
+    },
+    {
+      "id": "c0c57f6011b7b19b",
+      "source_id": "github-blog",
+      "source_name": "GitHub Blog",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "published_at": "2026-12-22T16:00:00.000Z",
+      "summary": "This is a first step toward a self-improving analytics agent.\nThe post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+      "fetched_at": "2026-12-23T03:12:00.443Z"
+    },
+    {
+      "id": "f8cf4ffc16bb6739",
+      "source_id": "microsoft-ai-blog",
+      "source_name": "Microsoft AI Blog",
+      "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
+      "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+      "published_at": "2026-12-03T18:08:41.000Z",
+      "summary": "The post A philosopher’s take on AI: Responsibility must rest in human hands appeared first on Source.",
+      "fetched_at": "2026-12-23T03:12:01.987Z"
+    },
+    {
+      "id": "d882350a878cfb0a",
+      "source_id": "microsoft-ai-blog",
+      "source_name": "Microsoft AI Blog",
+      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+      "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+      "published_at": "2026-12-01T20:48:14.000Z",
+      "summary": "The post Designing tomorrow’s airport journeys with the help of Microsoft Copilot appeared first on Source.",
+      "fetched_at": "2026-12-23T03:12:01.987Z"
+    },
+    {
+      "id": "2e3049c8fb9c6f5b",
+      "source_id": "microsoft-ai-blog",
+      "source_name": "Microsoft AI Blog",
+      "title": "Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences",
+      "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/",
+      "published_at": "2026-11-17T18:10:16.000Z",
+      "summary": "The post Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences  appeared first on Source.",
+      "fetched_at": "2026-12-23T03:12:01.987Z"
+    },
+    {
+      "id": "abf43466dd6279e3",
+      "source_id": "microsoft-ai-blog",
+      "source_name": "Microsoft AI Blog",
+      "title": "Before the ambulance arrives: How AI is helping the NHS rethink patient care",
+      "url": "https://news.microsoft.com/source/emea/features/before-the-ambulance-arrives-how-ai-is-helping-the-nhs-rethink-patient-care/",
+      "published_at": "2026-10-21T16:24:40.000Z",
+      "summary": "The post Before the ambulance arrives: How AI is helping the NHS rethink patient care appeared first on Source.",
+      "fetched_at": "2026-12-23T03:12:01.987Z"
+    },
+    {
+      "id": "0b89b9ba6bafcc6e",
+      "source_id": "microsoft-ai-blog",
+      "source_name": "Microsoft AI Blog",
+      "title": "A concrete vision: Saint-Gobain and Microsoft Discovery build for the future",
+      "url": "https://news.microsoft.com/source/emea/features/a-concrete-vision-saint-gobain-and-microsoft-discovery-build-for-the-future/",
+      "published_at": "2026-10-20T12:28:37.000Z",
+      "summary": "The post A concrete vision: Saint-Gobain and Microsoft Discovery build for the future appeared first on Source.",
+      "fetched_at": "2026-12-23T03:12:01.987Z"
+    },
+    {
+      "id": "65baa91f22dfacfc",
+      "source_id": "microsoft-ai-blog",
+      "source_name": "Microsoft AI Blog",
+      "title": "Missed a lecture? This AI agent at Bar-Ilan University helps students catch up",
+      "url": "https://news.microsoft.com/source/emea/features/missed-a-lecture-this-ai-agent-at-bar-ilan-university-helps-students-catch-up/",
+      "published_at": "2026-10-15T15:22:58.000Z",
+      "summary": "The post Missed a lecture? This AI agent at Bar-Ilan University helps students catch up appeared first on Source.",
+      "fetched_at": "2026-12-23T03:12:01.987Z"
+    },
+    {
+      "id": "acbc56a97bcef2c4",
+      "source_id": "microsoft-ai-blog",
+      "source_name": "Microsoft AI Blog",
+      "title": "What if everything changes tomorrow? A Canadian company is using AI to help businesses navigate supply chain uncertainty",
+      "url": "https://news.microsoft.com/source/canada/features/ai/kinaxis-supply-chain/",
+      "published_at": "2026-09-10T13:08:37.000Z",
+      "summary": "The post What if everything changes tomorrow? A Canadian company is using AI to help businesses navigate supply chain uncertainty appeared first on Source.",
+      "fetched_at": "2026-12-23T03:12:01.987Z"
+    },
+    {
+      "id": "02ea2fd94a47a5a2",
+      "source_id": "microsoft-ai-blog",
+      "source_name": "Microsoft AI Blog",
+      "title": "How Kier Group’s Louisa Finlay is using Copilot to drive safety and productivity in the construction industry",
+      "url": "https://news.microsoft.com/source/emea/features/how-kier-groups-louisa-finlay-is-using-copilot-to-drive-safety-and-productivity-in-the-construction-industry/",
+      "published_at": "2026-09-02T16:28:46.000Z",
+      "summary": "The post How Kier Group’s Louisa Finlay is using Copilot to drive safety and productivity in the construction industry appeared first on Source.",
+      "fetched_at": "2026-12-23T03:12:01.987Z"
+    },
+    {
+      "id": "da3c1c941539d6ce",
+      "source_id": "microsoft-ai-blog",
+      "source_name": "Microsoft AI Blog",
+      "title": "How to build an AI agent: A simple guide for anyone",
+      "url": "https://news.microsoft.com/signal/articles/how-to-build-an-ai-agent-guide/",
+      "published_at": "2026-08-10T15:07:06.000Z",
+      "summary": "The post How to build an AI agent: A simple guide for anyone appeared first on Source.",
+      "fetched_at": "2026-12-23T03:12:01.987Z"
+    }
+  ],
+  "by_source": {
+    "azure-blog": {
+      "new_count": 1,
+      "removed_count": 1,
+      "new_articles": [
+        {
+          "id": "aac28601f5be19b9",
+          "source_id": "azure-blog",
+          "source_name": "Azure Blog",
+          "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+          "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+          "published_at": "2026-12-21T14:00:00.000Z",
+          "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers.\nThe post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog.",
+          "fetched_at": "2026-12-23T03:12:00.759Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "77e62298fd221a2b",
+          "source_id": "azure-blog",
+          "source_name": "Azure Blog",
+          "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
+          "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+          "published_at": "2026-11-17T18:20:00.000Z",
+          "summary": "Azure Cobalt 200 VMs bring improved performance and efficiency to cloud-native applications, databases, developer tools, and agentic AI workloads.\nThe post Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era appeared first on Microsoft Azure Blog.",
+          "fetched_at": "2026-12-22T03:44:20.392Z"
+        }
+      ]
+    },
+    "commandline-blog": {
+      "new_count": 1,
+      "removed_count": 1,
+      "new_articles": [
+        {
+          "id": "0330822de13dd345",
+          "source_id": "commandline-blog",
+          "source_name": "Windows Command Line Blog",
+          "title": "PowerToys 0.103 is here: a big reliability push, a Command Palette tray menu, and Paste as JPG",
+          "url": "https://devblogs.microsoft.com/commandline/powertoys-0-103-is-here-a-big-reliability-push-a-command-palette-tray-menu-and-paste-as-jpg/",
+          "published_at": "2026-12-22T11:35:42.000Z",
+          "summary": "PowerToys 0.103 focuses on performance and reliability, with fewer crashes and hangs and a lighter startup, plus a Command Palette tray menu, a redesigned Performance Monitor, Paste as JPG, and a WinUI 3 Workspaces editor.\nThe post PowerToys 0.103 is here: a big reliability push, a Command Palette tray menu, and Paste as JPG appeared first on Windows Command Line.",
+          "fetched_at": "2026-12-23T03:12:02.076Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "efa07eac462c3786",
+          "source_id": "commandline-blog",
+          "source_name": "Windows Command Line Blog",
+          "title": "PowerToys 0.100 is here: new Shortcut Guide, Command Palette improvements and much more!",
+          "url": "https://devblogs.microsoft.com/commandline/powertoys-0-100-is-here-new-shortcut-guide-command-palette-improvements-and-much-more/",
+          "published_at": "2026-06-10T06:26:45.000Z",
+          "summary": "We’re back with a fresh PowerToys release! This month introduces the brand-new Shortcut Guide, a major Command Palette update with the new Extension Gallery and multi-monitor Dock support, and a wave of improvements to Power Display. We’ve also upgraded PowerToys to .NET 10, improved auto-update reliability, reduced installer size, and continued modernizing the app experience […]\nThe post PowerToys 0.100 is here: new Shortcut Guide, Command Palette improvements and much more! appeared first on Windows Command Line.",
+          "fetched_at": "2026-12-22T03:44:22.542Z"
+        }
+      ]
+    },
+    "fabric-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "github-blog": {
+      "new_count": 1,
+      "removed_count": 1,
+      "new_articles": [
+        {
+          "id": "c0c57f6011b7b19b",
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+          "published_at": "2026-12-22T16:00:00.000Z",
+          "summary": "This is a first step toward a self-improving analytics agent.\nThe post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+          "fetched_at": "2026-12-23T03:12:00.443Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "8c408ba7c6bff167",
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "title": "12 years of the GitHub Security Bug Bounty program",
+          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+          "published_at": "2026-12-09T17:01:50.000Z",
+          "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.\nThe post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog.",
+          "fetched_at": "2026-12-22T03:44:19.433Z"
+        }
+      ]
+    },
+    "m365-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "microsoft-ai-blog": {
+      "new_count": 9,
+      "removed_count": 0,
+      "new_articles": [
+        {
+          "id": "f8cf4ffc16bb6739",
+          "source_id": "microsoft-ai-blog",
+          "source_name": "Microsoft AI Blog",
+          "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
+          "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+          "published_at": "2026-12-03T18:08:41.000Z",
+          "summary": "The post A philosopher’s take on AI: Responsibility must rest in human hands appeared first on Source.",
+          "fetched_at": "2026-12-23T03:12:01.987Z"
+        },
+        {
+          "id": "d882350a878cfb0a",
+          "source_id": "microsoft-ai-blog",
+          "source_name": "Microsoft AI Blog",
+          "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+          "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+          "published_at": "2026-12-01T20:48:14.000Z",
+          "summary": "The post Designing tomorrow’s airport journeys with the help of Microsoft Copilot appeared first on Source.",
+          "fetched_at": "2026-12-23T03:12:01.987Z"
+        },
+        {
+          "id": "2e3049c8fb9c6f5b",
+          "source_id": "microsoft-ai-blog",
+          "source_name": "Microsoft AI Blog",
+          "title": "Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences",
+          "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/",
+          "published_at": "2026-11-17T18:10:16.000Z",
+          "summary": "The post Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences  appeared first on Source.",
+          "fetched_at": "2026-12-23T03:12:01.987Z"
+        },
+        {
+          "id": "abf43466dd6279e3",
+          "source_id": "microsoft-ai-blog",
+          "source_name": "Microsoft AI Blog",
+          "title": "Before the ambulance arrives: How AI is helping the NHS rethink patient care",
+          "url": "https://news.microsoft.com/source/emea/features/before-the-ambulance-arrives-how-ai-is-helping-the-nhs-rethink-patient-care/",
+          "published_at": "2026-10-21T16:24:40.000Z",
+          "summary": "The post Before the ambulance arrives: How AI is helping the NHS rethink patient care appeared first on Source.",
+          "fetched_at": "2026-12-23T03:12:01.987Z"
+        },
+        {
+          "id": "0b89b9ba6bafcc6e",
+          "source_id": "microsoft-ai-blog",
+          "source_name": "Microsoft AI Blog",
+          "title": "A concrete vision: Saint-Gobain and Microsoft Discovery build for the future",
+          "url": "https://news.microsoft.com/source/emea/features/a-concrete-vision-saint-gobain-and-microsoft-discovery-build-for-the-future/",
+          "published_at": "2026-10-20T12:28:37.000Z",
+          "summary": "The post A concrete vision: Saint-Gobain and Microsoft Discovery build for the future appeared first on Source.",
+          "fetched_at": "2026-12-23T03:12:01.987Z"
+        },
+        {
+          "id": "65baa91f22dfacfc",
+          "source_id": "microsoft-ai-blog",
+          "source_name": "Microsoft AI Blog",
+          "title": "Missed a lecture? This AI agent at Bar-Ilan University helps students catch up",
+          "url": "https://news.microsoft.com/source/emea/features/missed-a-lecture-this-ai-agent-at-bar-ilan-university-helps-students-catch-up/",
+          "published_at": "2026-10-15T15:22:58.000Z",
+          "summary": "The post Missed a lecture? This AI agent at Bar-Ilan University helps students catch up appeared first on Source.",
+          "fetched_at": "2026-12-23T03:12:01.987Z"
+        },
+        {
+          "id": "acbc56a97bcef2c4",
+          "source_id": "microsoft-ai-blog",
+          "source_name": "Microsoft AI Blog",
+          "title": "What if everything changes tomorrow? A Canadian company is using AI to help businesses navigate supply chain uncertainty",
+          "url": "https://news.microsoft.com/source/canada/features/ai/kinaxis-supply-chain/",
+          "published_at": "2026-09-10T13:08:37.000Z",
+          "summary": "The post What if everything changes tomorrow? A Canadian company is using AI to help businesses navigate supply chain uncertainty appeared first on Source.",
+          "fetched_at": "2026-12-23T03:12:01.987Z"
+        },
+        {
+          "id": "02ea2fd94a47a5a2",
+          "source_id": "microsoft-ai-blog",
+          "source_name": "Microsoft AI Blog",
+          "title": "How Kier Group’s Louisa Finlay is using Copilot to drive safety and productivity in the construction industry",
+          "url": "https://news.microsoft.com/source/emea/features/how-kier-groups-louisa-finlay-is-using-copilot-to-drive-safety-and-productivity-in-the-construction-industry/",
+          "published_at": "2026-09-02T16:28:46.000Z",
+          "summary": "The post How Kier Group’s Louisa Finlay is using Copilot to drive safety and productivity in the construction industry appeared first on Source.",
+          "fetched_at": "2026-12-23T03:12:01.987Z"
+        },
+        {
+          "id": "da3c1c941539d6ce",
+          "source_id": "microsoft-ai-blog",
+          "source_name": "Microsoft AI Blog",
+          "title": "How to build an AI agent: A simple guide for anyone",
+          "url": "https://news.microsoft.com/signal/articles/how-to-build-an-ai-agent-guide/",
+          "published_at": "2026-08-10T15:07:06.000Z",
+          "summary": "The post How to build an AI agent: A simple guide for anyone appeared first on Source.",
+          "fetched_at": "2026-12-23T03:12:01.987Z"
+        }
+      ],
+      "removed_articles": []
+    },
+    "vscode-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    }
+  },
+  "diff_result": true
+}

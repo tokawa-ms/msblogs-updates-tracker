@@ -1,0 +1,18 @@
+{
+  "summary": "Microsoft Foundryでは、OpenAIのGPT-Adaが厳選された顧客向けのプライベートプレビューとして提供開始された。GPT-Adaは、多数の変数や相互依存関係を抱え、従来の手法では解決しにくい課題に対して仮説を立て、制約下で検証しながら長時間推論するための上位モデルだ。GPT-6.3 Astraは一般提供開始となり、両モデルが同じFoundryの管理基盤上で利用可能になった。",
+  "keyPoints": [
+    "GPT-Adaは、複雑なソフトウェア工学、科学研究、製品設計、ゲーム開発など、多段階で相互依存する課題を扱う。複数のエージェントで失敗原因や修正案を比較し、実行内容を段階的に移行できる。",
+    "プライベートプレビューは厳選顧客から始まり、申請の審査では利用資格とユースケースが確認される。関心の申請がアクセス保証を意味するわけではなく、承認顧客は実利用に基づくフィードバックを通じてモデル形成に関与できる。",
+    "プライベートプレビューではGlobal StandardとData Zone Standardを利用でき、前者はAzureリージョン全体での柔軟な利用、後者は米国とEUのデータゾーン内での処理を対象とする。",
+    "GPT-AdaはGPT-6.3 Astraと同じ音声・映像入力を扱い、GPT-Adaは見聞きした内容に対するより深い推論を特徴とする。両モデルの利用にはMicrosoft Foundryの同一のアイデンティティ、ガバナンス、監視制御が適用される。"
+  ],
+  "significance": "長期的な研究、複雑な移行作業、音声・映像を伴う高度な推論を必要とする承認済み組織には、より複雑な課題を扱える選択肢が加わる。一方で、GPT-Adaは利用資格と審査を伴うプライベートプレビュー段階であり、一般利用が始まったのはGPT-6.3 Astraである。",
+  "summaryEn": "Microsoft Foundry now offers OpenAI's GPT-Ada in private preview for select customers. GPT-Ada is intended for problems involving many variables or dependencies that stalled conventional approaches, and for sustained reasoning and hypothesis testing. GPT-6.3 Astra is now generally available, giving the platform two frontier-model options.",
+  "keyPointsEn": [
+    "GPT-Ada is designed for complex software engineering, scientific research, product design, and gaming, including multi-agent investigation, comparison of fixes or hypotheses, and staged migration work with developer approval.",
+    "Private preview access begins with a select group of customers; applications are reviewed for eligibility and use case, approval is not guaranteed, and approved customers can provide feedback from real-world use cases.",
+    "GPT-Ada private preview offers Global Standard and Data Zone Standard deployments: the former is available across Azure regions worldwide, while the latter keeps processing in the US and EU data zones.",
+    "GPT-Ada accepts the same audio and video inputs as GPT-6.3 Astra but is distinguished by deeper reasoning over what it sees and hears. Both models operate under Foundry's identity, governance, and monitoring controls."
+  ],
+  "significanceEn": "Approved organizations that need to handle long-term research, complex migrations, or deep reasoning over audio and video gain an additional model for difficult problems. GPT-Ada remains subject to private-preview eligibility and review, whereas GPT-6.3 Astra is available today for production agents."
+}
