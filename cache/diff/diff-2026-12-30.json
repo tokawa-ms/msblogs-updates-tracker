@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-30",
+  "compared_with": "2026-12-29",
+  "source_count": 7,
+  "new_count": 1,
+  "removed_count": 1,
+  "new_articles": [
+    {
+      "id": "b0c49d2403a8341e",
+      "source_id": "github-blog",
+      "source_name": "GitHub Blog",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "published_at": "2026-12-29T16:00:00.000Z",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog.",
+      "fetched_at": "2026-12-30T03:21:13.274Z"
+    }
+  ],
+  "by_source": {
+    "azure-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "commandline-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "fabric-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "github-blog": {
+      "new_count": 1,
+      "removed_count": 1,
+      "new_articles": [
+        {
+          "id": "b0c49d2403a8341e",
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+          "published_at": "2026-12-29T16:00:00.000Z",
+          "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog.",
+          "fetched_at": "2026-12-30T03:21:13.274Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "7508621543cf5c8e",
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "title": "GitHub availability report: November 2026",
+          "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+          "published_at": "2026-12-10T01:36:41.000Z",
+          "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
+          "fetched_at": "2026-12-29T04:35:51.963Z"
+        }
+      ]
+    },
+    "m365-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "microsoft-ai-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "vscode-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    }
+  },
+  "diff_result": true
+}

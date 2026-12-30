@@ -1,0 +1,18 @@
+{
+  "summary": "bcryptの共同開発者Niels Provos氏は、計算機の高速化に合わせて調整できるパスワードハッシュを設計し、Google Safe BrowsingやHoneyDなどの防御技術にも携わってきた。記事は、AIエージェントの権限乱用やAI生成の脆弱性報告に対し、人が確認できる決定論的ポリシーや脆弱性の実証を重視するIron Curtainの取り組みを紹介し、「何が問題になり得るか」を想像して防御する姿勢をたどる。",
+  "keyPoints": [
+    "bcryptは、計算機が速くなるほどハッシュ処理を遅く調整できる設計で、Provos氏によれば現在も「ほぼどこでも」使われている。",
+    "Iron Curtainでは、平易な英語で書いた憲章をLLMが決定論的なポリシーに変換し、人が確認する。LLM自身の予測しにくい判断を安全策にしないことが狙い。",
+    "Iron Curtainに脆弱性発見のワークフローを組み込み、Mythosが見つけた16年前のFFmpeg脆弱性と、新たなFFmpegのゼロデイを再発見したとProvos氏は述べる。このツールはオープンソース化された。",
+    "Google Safe Browsingは、悪意あるウェブサイトを特定・再確認し、ブラウザーに警告を送る機械学習システムとして始まった。Googleによると、現在は50億台超のデバイスの保護に役立っている。"
+  ],
+  "significance": "AIエージェントに広い権限を与える利用者には、人が確認できる決定論的な制御を目指す設計が関係する。また、AI生成の低品質な報告に追われるオープンソース保守者にとっては、脆弱性候補を見つけるだけでなく、本物かどうかを確かめる手段が課題となる。記事は、Iron Curtainの公開と、実証を重視するProv​​os氏の考えをこの課題に結び付けている。",
+  "summaryEn": "Niels Provos, co-creator of bcrypt, designed a password hash that can be adjusted as computers get faster and has also worked on defenses such as Google Safe Browsing and HoneyD. The article describes Iron Curtain, his effort to address AI-agent misuse and AI-generated vulnerability reports with human-reviewable deterministic policies and verifiable findings, tracing his broader approach of imagining what can go wrong to build defenses.",
+  "keyPointsEn": [
+    "bcrypt is designed so hashing can be made slower as computers get faster; Provos says it is still used “almost everywhere.”",
+    "With Iron Curtain, an LLM converts a plain-English constitution into a deterministic policy for human review. The aim is not to rely on the LLM’s unpredictable judgments as the guardrail.",
+    "Provos says Iron Curtain’s vulnerability-discovery workflow rediscovered the 16-year-old FFmpeg vulnerability found by Mythos and a new FFmpeg zero-day. The tool was made open source.",
+    "Google Safe Browsing began as a machine-learning system to identify and double-check malicious websites and send warnings to browsers. Google says it now helps protect more than five billion devices."
+  ],
+  "significanceEn": "For people giving AI agents broad access, the design aims to provide deterministic controls that humans can review. For open-source maintainers overwhelmed by low-quality AI-generated reports, the challenge is not just finding candidates but determining which are real. The article connects Iron Curtain’s open-source release and Provos’s emphasis on proof to that challenge."
+}
