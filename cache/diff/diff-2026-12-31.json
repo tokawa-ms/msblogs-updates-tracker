@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-31",
+  "compared_with": "2026-12-30",
+  "source_count": 7,
+  "new_count": 1,
+  "removed_count": 1,
+  "new_articles": [
+    {
+      "id": "15d0de84236a8e3f",
+      "source_id": "github-blog",
+      "source_name": "GitHub Blog",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "published_at": "2026-12-30T16:00:00.000Z",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+      "fetched_at": "2026-12-31T03:30:50.545Z"
+    }
+  ],
+  "by_source": {
+    "azure-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "commandline-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "fabric-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "github-blog": {
+      "new_count": 1,
+      "removed_count": 1,
+      "new_articles": [
+        {
+          "id": "15d0de84236a8e3f",
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+          "published_at": "2026-12-30T16:00:00.000Z",
+          "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+          "fetched_at": "2026-12-31T03:30:50.545Z"
+        }
+      ],
+      "removed_articles": [
+        {
+          "id": "21e50d90d7ee5b05",
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "title": "Update on the May 2026 GitHub security incident",
+          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+          "published_at": "2026-12-10T22:01:44.000Z",
+          "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.\nThe post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.",
+          "fetched_at": "2026-12-30T03:21:13.274Z"
+        }
+      ]
+    },
+    "m365-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "microsoft-ai-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    },
+    "vscode-blog": {
+      "new_count": 0,
+      "removed_count": 0,
+      "new_articles": [],
+      "removed_articles": []
+    }
+  },
+  "diff_result": true
+}
